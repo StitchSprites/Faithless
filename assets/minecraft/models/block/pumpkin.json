@@ -1,11 +1,11 @@
 {
-	"parent": "block/block_workstation",
+	"parent": "block/block",
 	"textures": {
 		"bottom": "block/pumpkin_bottom",
 		"side": "block/pumpkin_side",
 		"top": "block/pumpkin_top",
 		"break": "block/pumpkin_break",
-		"particle": "block/particle/pumpkin"
+		"particle": "block/pumpkin_particle"
 	},
 	"elements": [
 		{

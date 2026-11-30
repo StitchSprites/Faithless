@@ -1,5 +1,5 @@
 {
-	"parent": "block/flower_pot_cross",
+	"parent": "block/flower_pot_cross_0",
 	"textures": {
 		"vines": "block/flower_pot_cornflower",
 		"plant": "block/cornflower"

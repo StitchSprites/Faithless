@@ -1,6 +1,4 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "item/red_carpet"
-  }
-}
+    "layer0": "item/red_carpet"}}

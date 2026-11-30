@@ -2,7 +2,7 @@
 	"ambientocclusion": false,
 	"textures": {
 		"0": "block/ice",
-		"1": "block/alt/ice",
+		"1": "block/ice_inventory",
 		"particle": "block/ice"
 	},
 	"elements": [

@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"top": "block/cherry_door_top",
+		"top": "block/cherry_door",
 		"particle": "block/air"
 	},
 	"elements": [
@@ -10,28 +10,30 @@
 			"from": [0, 0, 13],
 			"to": [16, 16, 16],
 			"faces": {
-				"north": {"uv": [5.5, 0, 9.5, 8], "texture": "#top"},
-				"east": {"uv": [4.75, 0, 5.5, 8], "texture": "#top", "cullface": "east"},
-				"south": {"uv": [0.75, 0, 4.75, 8], "texture": "#top", "cullface": "south"},
-				"west": {"uv": [0, 0, 0.75, 8], "texture": "#top", "cullface": "west"},
-				"up": {"uv": [10.25, 0, 9.5, 8], "rotation": 90, "texture": "#top", "cullface": "up"}
+				"north": {"uv": [5.5, 0, 9.5, 4], "texture": "#top"},
+				"east": {"uv": [4.75, 0, 5.5, 4], "texture": "#top", "cullface": "east"},
+				"south": {"uv": [0.75, 0, 4.75, 4], "texture": "#top", "cullface": "south"},
+				"west": {"uv": [0, 0, 0.75, 4], "texture": "#top", "cullface": "west"},
+				"up": {"uv": [9.5, 0.75, 13.5, 0], "rotation": 180, "texture": "#top", "cullface": "up"}
 			}
 		},
 		{
 			"from": [2.9, 0, 16],
 			"to": [13.1, 12.1, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 0, 14]},
 			"faces": {
-				"east": {"uv": [14.5, 1.5, 13.75, 7.5], "texture": "#top"},
-				"west": {"uv": [11.25, 1.5, 10.5, 7.5], "texture": "#top"},
-				"up": {"uv": [11.25, 1.5, 13.75, 0], "texture": "#top"}
+				"east": {"uv": [13.5, 2.25, 12.75, 5.25], "texture": "#top"},
+				"west": {"uv": [10.25, 2.25, 9.5, 5.25], "texture": "#top"},
+				"up": {"uv": [10.25, 2.25, 12.75, 1.5], "texture": "#top"}
 			}
 		},
 		{
 			"from": [2.9, 0, 14],
 			"to": [13.1, 12.1, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 0, 13]},
 			"faces": {
-				"north": {"uv": [11.25, 1.5, 13.75, 7.5], "texture": "#top"},
-				"south": {"uv": [11.25, 1.5, 13.75, 7.5], "texture": "#top"}
+				"north": {"uv": [4.75, 9, 7.25, 12], "texture": "#top"},
+				"south": {"uv": [0.75, 9, 3.25, 12], "texture": "#top", "cullface": "south"}
 			}
 		}
 	]

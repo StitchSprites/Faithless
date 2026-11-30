@@ -1,8 +1,8 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"pod": "block/pitcher_crop_side",
-		"crop": "block/pitcher_crop_bottom_stage_1",
+		"pod": "block/pitcher_pod_stage_2",
+		"crop": "block/pitcher_crop_stage_1",
 		"particle": "block/air"
 	},
 	"elements": [

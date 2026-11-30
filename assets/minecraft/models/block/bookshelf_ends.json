@@ -2,7 +2,7 @@
 	"parent": "block/block",
 	"textures": {
 		"1": "block/bookshelf_top",
-		"particle": "block/particle/bookshelf"
+		"particle": "block/bookshelf_particle"
 	},
 	"elements": [
 		{

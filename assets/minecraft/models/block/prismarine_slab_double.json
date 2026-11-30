@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/prismarine_slab_side"
+    "end": "block/prismarine_slab_side",
+    "side": "block/prismarine_slab_side"
   }
 }

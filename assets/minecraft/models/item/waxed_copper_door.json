@@ -1,6 +1,7 @@
 {
-  "parent": "item/waxed_icon",
-  "textures": {
-      "layer0": "item/copper_door"
-  }
+	"parent": "item/acacia_door",
+	"textures": {
+		"0": "block/copper_door",
+		"1": "item/waxed_copper_door"
+	}
 }

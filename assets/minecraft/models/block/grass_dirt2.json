@@ -1,7 +1,8 @@
 {
+	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/short_grass_dirt",
-		"particle": "block/short_grass_dirt"
+		"0": "block/grass_dirt",
+		"particle": "block/grass_dirt"
 	},
 	"elements": [
 		{

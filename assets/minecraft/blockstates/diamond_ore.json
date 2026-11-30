@@ -1,10 +1,10 @@
 {
   "variants": {
     "": [
-      { "model": "block/diamond_ore" },
-      { "model": "block/diamond_ore_mirrored" },
-      { "model": "block/diamond_ore", "y": 180 },
-      { "model": "block/diamond_ore_mirrored", "y": 180 }
+      { "model": "minecraft:block/diamond_ore" },
+      { "model": "minecraft:block/diamond_ore_mirrored" },
+      { "model": "minecraft:block/diamond_ore", "y": 180 },
+      { "model": "minecraft:block/diamond_ore_mirrored", "y": 180 }
     ]
   }
 }

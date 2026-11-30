@@ -1,6 +1,6 @@
 {
     "parent": "block/comparator",
 	"textures": {
-		"0": "block/comparator_on"
+		"0": "block/repeater/comparator_on"
 	}
 }

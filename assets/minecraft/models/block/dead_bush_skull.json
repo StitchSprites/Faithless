@@ -1,8 +1,7 @@
 {
-	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "block/dead_bush",
-		"1": "block/entity/skeleton",
+		"1": "block/entity/skeleton/skeleton",
 		"particle": "block/dead_bush"
 	},
 	"elements": [
@@ -29,11 +28,11 @@
 			"to": [10.4, 2.9, 13.4],
 			"rotation": {"angle": -22.5, "axis": "x", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [8, 0, 12, 4], "rotation": 180, "texture": "#1"},
-				"east": {"uv": [0, 4, 4, 8], "rotation": 270, "texture": "#1"},
-				"south": {"uv": [4, 0, 8, 4], "texture": "#1"},
-				"west": {"uv": [8, 4, 12, 8], "rotation": 90, "texture": "#1"},
-				"up": {"uv": [4, 4, 8, 8], "rotation": 180, "texture": "#1"}
+				"north": {"uv": [4, 0, 6, 4], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [0, 4, 2, 8], "rotation": 270, "texture": "#1"},
+				"south": {"uv": [2, 0, 4, 4], "texture": "#1"},
+				"west": {"uv": [4, 4, 6, 8], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [2, 4, 4, 8], "rotation": 180, "texture": "#1"}
 			}
 		}
 	]

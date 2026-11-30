@@ -1,12 +1,9 @@
 {
-  "parent": "block/block_workstation",
+  "parent": "block/orientable_with_bottom",
   "textures": {
-    "up": "block/pumpkin_top",
-    "north": "block/carved_pumpkin",
-    "down": "block/pumpkin_bottom",
-    "east": "block/pumpkin_side",
-    "south": "block/pumpkin_side",
-    "west": "block/pumpkin_side",
-	"particle": "block/particle/pumpkin"
+    "top": "block/pumpkin_top",
+    "front": "block/carved_pumpkin",
+    "bottom": "block/pumpkin_bottom",
+    "side": "block/pumpkin_side"
   }
 }

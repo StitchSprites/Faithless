@@ -1,5 +1,5 @@
 {
-	"parent": "block/wall_post",
+	"parent": "block/brick_wall_post",
 	"textures": {
 		"wall": "block/polished_tuff_wall",
 		"particle": "block/polished_tuff"

@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"parent": "item/crossbow",
 	"textures": {
-		"1": "item/alt/arrow",
-		"layer0": "item/crossbow_pulling_10"
+		"1": "block/entity/arrow",
+		"layer0": "item/crossbow/crossbow11"
 	},
 	"elements": [
 		{
@@ -275,8 +275,8 @@
 			"to": [18.25, 18, 11.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 15.5, 8]},
 			"faces": {
-				"east": {"uv": [0, 5, 5, 10], "rotation": 270, "texture": "#1"},
-				"west": {"uv": [0, 5, 5, 10], "rotation": 90, "texture": "#1"}
+				"east": {"uv": [0, 2.5, 2.5, 5], "rotation": 270, "texture": "#1"},
+				"west": {"uv": [0, 2.5, 2.5, 5], "rotation": 90, "texture": "#1"}
 			}
 		},
 		{
@@ -284,8 +284,8 @@
 			"to": [19.25, 16, 11.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 15.5, 8]},
 			"faces": {
-				"up": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"},
-				"down": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"}
+				"up": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"}
 			}
 		},
 		{
@@ -293,8 +293,8 @@
 			"to": [19.25, 18, 9.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 15.5, 8]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 5], "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"}
+				"north": {"uv": [0, 0, 8, 2.5], "texture": "#1"},
+				"south": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"}
 			}
 		}
 	],

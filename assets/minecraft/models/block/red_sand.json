@@ -1,7 +1,8 @@
 {
-	"parent": "block/cube_unstable",
+	"parent": "block/sand",
 	"textures": {
-		"all": "block/red_sand",
-		"break": "block/red_sand_unstable"
+		"0": "block/red_sand",
+		"1": "block/red_sand_unstable",
+		"particle": "block/red_sand"
 	}
 }

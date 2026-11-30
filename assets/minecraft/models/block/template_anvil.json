@@ -1,5 +1,5 @@
 {
-	"parent": "block/block_workstation",
+	"parent": "block/block",
 	"textures": {
 		"2": "block/anvil_base",
 		"particle": "block/anvil",
@@ -52,26 +52,5 @@
 				"down": {"uv": [3, 0, 13, 16], "rotation": 180, "texture": "#2"}
 			}
 		}
-	],
-    "display": {
-		"thirdperson_righthand": {
-			"rotation": [56.5, 90, 0],
-			"translation": [-6, 3.5, 3.5],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"thirdperson_lefthand": {
-			"rotation": [56.5, 90, 0],
-			"translation": [-6, 3.5, 3.5],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"firstperson_righthand": {
-			"rotation": [5, 270, 0],
-			"translation": [-9, 2, -1],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"firstperson_lefthand": {
-			"rotation": [13.19, 93.39, 5.79],
-			"translation": [4.25, 3.75, 0]
-		}
-    }
+	]
 }

@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/andesite_slab_double"
+    "end": "block/andesite_slab_double",
+    "side": "block/andesite_slab_double"
   }
 }

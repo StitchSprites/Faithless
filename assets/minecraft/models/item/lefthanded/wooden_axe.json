@@ -1,5 +1,5 @@
 {
-  "parent": "item/handheld_tools_left",
+  "parent": "item/handheld",
   "textures": {
     "layer0": "item/wooden_axe"
   }

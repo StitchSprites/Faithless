@@ -1,6 +1,6 @@
 {
   "parent": "block/tinted_cross",
   "textures": {
-    "cross": "block/short_grass3"
+    "cross": "block/grass3"
   }
 }

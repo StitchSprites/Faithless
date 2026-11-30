@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/weathered_copper_trapdoor"
-    }
+	"parent": "item/acacia_trapdoor",
+	"textures": {
+		"0": "block/weathered_copper_trapdoor",
+		"1": "item/weathered_copper_trapdoor"
+	}
 }

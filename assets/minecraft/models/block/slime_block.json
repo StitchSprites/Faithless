@@ -1,7 +1,7 @@
-{
-	"parent": "block/cube_slime",
-	"textures": {
-		"all": "block/slime_block",
-		"inner": "block/slime_block_bottom"
-	}
+{   "parent": "block/honey_block",
+    "textures": {
+        "particle": "block/slime_block",
+        "down": "block/slime_block"
+    }
 }
+

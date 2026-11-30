@@ -1,5 +1,6 @@
 {
-	"parent": "block/block_workstation",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"textures": {
 		"pivot": "block/grindstone_pivot",
 		"round": "block/grindstone_round",
@@ -63,26 +64,5 @@
 				"down": {"uv": [8, 0, 16, 12], "texture": "#round"}
 			}
 		}
-	],
-    "display": {
-		"thirdperson_righthand": {
-			"rotation": [56.5, 90, 0],
-			"translation": [-6, 3.5, 3.5],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"thirdperson_lefthand": {
-			"rotation": [56.5, 90, 0],
-			"translation": [-6, 3.5, 3.5],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"firstperson_righthand": {
-			"rotation": [5, 270, 0],
-			"translation": [-9, 2, -1],
-			"scale": [0.6, 0.6, 0.6]
-		},
-		"firstperson_lefthand": {
-			"rotation": [13.19, 93.39, 5.79],
-			"translation": [4.25, 3.75, 0]
-		}
-    }
+	]
 }

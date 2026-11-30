@@ -1,1 +1,5 @@
-{"textures":["soul_dust"]}
+{
+  "textures": [
+    "minecraft:soul_dust"
+  ]
+}

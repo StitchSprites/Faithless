@@ -1,4 +1,6 @@
 {
+	"credit": "Made with Blockbench",
+	"texture": "textures/entity/horse/horse_brown.png",
 	"textureSize": [64, 64],
 	"models": [
 		{

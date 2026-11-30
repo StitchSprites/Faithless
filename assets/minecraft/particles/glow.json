@@ -1,1 +1,6 @@
-{"textures":["glow","glow2"]}
+{
+  "textures": [
+    "minecraft:glow",
+    "minecraft:glow2"
+  ]
+}

@@ -1,7 +1,6 @@
 {
-	"parent": "item/stone_brick_stairs",
-	"textures": {
-		"0": "block/mossy_stone_bricks_model",
-		"1": "block/alt/mossy_stone_brick_stairs"
-	}
+  "parent": "item/stone_brick_stairs",
+  "textures": {
+    "side": "block/mossy_stone_bricks_model"
+  }
 }

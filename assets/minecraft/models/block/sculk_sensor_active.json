@@ -2,6 +2,6 @@
     "parent": "block/sculk_sensor",
     "textures": {
         "tendrils": "block/sculk_sensor_tendril_active",
-        "particle": "block/particle/sculk"
+        "particle": "block/sculk_particle"
     }
 }

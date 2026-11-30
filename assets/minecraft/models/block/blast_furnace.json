@@ -4,8 +4,8 @@
 		"0": "block/blast_furnace_bottom",
 		"2": "block/blast_furnace_side",
 		"3": "block/blast_furnace_top",
-		"4": "block/blast_furnace_front",
-		"5": "block/blast_furnace_inner",
+		"4": "block/blast_furnace_off",
+		"5": "block/blast_furnace_off_inner",
 		"particle": "block/blast_furnace_side"
 	},
 	"elements": [

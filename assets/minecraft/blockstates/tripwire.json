@@ -1,103 +1,103 @@
 {
     "multipart": [
         {   "when": { "attached": "false", "north": "false", "east":  "false", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_dot" }
+		"apply": { "model": "tripwire/dot" }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "true", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_cross" }
+		"apply": { "model": "tripwire/cross" }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "true", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_t" }
+		"apply": { "model": "tripwire/t" }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "true", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_t", "y": 90 }
+		"apply": { "model": "tripwire/t", "y": 90 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "false", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_t", "y": 180 }
+		"apply": { "model": "tripwire/t", "y": 180 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "true", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_t", "y": 270 }
+		"apply": { "model": "tripwire/t", "y": 270 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "true", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_bend" }
+		"apply": { "model": "tripwire/bend" }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "true", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_bend", "y": 90 }
+		"apply": { "model": "tripwire/bend", "y": 90 }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "false", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_bend", "y": 180 }
+		"apply": { "model": "tripwire/bend", "y": 180 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "false", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_bend", "y": 270 }
+		"apply": { "model": "tripwire/bend", "y": 270 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "false", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_line" }
+		"apply": { "model": "tripwire/line" }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "true", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_line", "y": 90 }
+		"apply": { "model": "tripwire/line", "y": 90 }
         },
         {   "when": { "attached": "false", "north": "true", "east":  "false", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_line" }
+		"apply": { "model": "tripwire/line" }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "true", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_line", "y": 90 }
+		"apply": { "model": "tripwire/line", "y": 90 }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "false", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_line" }
+		"apply": { "model": "tripwire/line" }
         },
         {   "when": { "attached": "false", "north": "false", "east":  "false", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_line", "y": 90 }
+		"apply": { "model": "tripwire/line", "y": 90 }
         },
 		
 		
 		
         {   "when": { "attached": "true", "north": "false", "east":  "false", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_dot_attached" }
+		"apply": { "model": "tripwire/dot_attached" }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "true", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_cross_attached" }
+		"apply": { "model": "tripwire/cross_attached" }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "true", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_t_attached" }
+		"apply": { "model": "tripwire/t_attached" }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "true", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_t_attached", "y": 90 }
+		"apply": { "model": "tripwire/t_attached", "y": 90 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "false", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_t_attached", "y": 180 }
+		"apply": { "model": "tripwire/t_attached", "y": 180 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "true", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_t_attached", "y": 270 }
+		"apply": { "model": "tripwire/t_attached", "y": 270 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "true", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_bend_attached" }
+		"apply": { "model": "tripwire/bend_attached" }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "true", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_bend_attached", "y": 90 }
+		"apply": { "model": "tripwire/bend_attached", "y": 90 }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "false", "south": "true", "west":  "true" },
-		"apply": { "model": "block/tripwire_bend_attached", "y": 180 }
+		"apply": { "model": "tripwire/bend_attached", "y": 180 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "false", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_bend_attached", "y": 270 }
+		"apply": { "model": "tripwire/bend_attached", "y": 270 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "false", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_line_attached" }
+		"apply": { "model": "tripwire/line_attached" }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "true", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_line_attached", "y": 90 }
+		"apply": { "model": "tripwire/line_attached", "y": 90 }
         },
         {   "when": { "attached": "true", "north": "true", "east":  "false", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_line_attached" }
+		"apply": { "model": "tripwire/line_attached" }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "true", "south": "false", "west":  "false" },
-		"apply": { "model": "block/tripwire_line_attached", "y": 90 }
+		"apply": { "model": "tripwire/line_attached", "y": 90 }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "false", "south": "true", "west":  "false" },
-		"apply": { "model": "block/tripwire_line_attached" }
+		"apply": { "model": "tripwire/line_attached" }
         },
         {   "when": { "attached": "true", "north": "false", "east":  "false", "south": "false", "west":  "true" },
-		"apply": { "model": "block/tripwire_line_attached", "y": 90 }
+		"apply": { "model": "tripwire/line_attached", "y": 90 }
         }
     ]
 }

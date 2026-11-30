@@ -1,7 +1,10 @@
 {
-  "parent": "block/cube_glow",
+  "parent": "block/cube_all_glow",
   "textures": {
-    "all": "block/blue_ice",
+    "up": "block/blue_ice",
+    "down": "block/blue_ice",
+    "side": "block/blue_ice",
+    "front": "block/blue_ice",
     "particle": "block/blue_ice"
   }
 }

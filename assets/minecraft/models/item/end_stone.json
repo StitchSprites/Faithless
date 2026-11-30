@@ -1,6 +1,6 @@
 {
-  "parent": "block/cube_all",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "block/end_stone"
+    "all": "minecraft:block/end_stone"
   }
 }

@@ -1,11 +1,12 @@
 {
-	"parent": "block/block_workstation",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"textures": {
 		"0": "block/blast_furnace_bottom",
 		"2": "block/blast_furnace_side",
 		"3": "block/blast_furnace_top",
-		"4": "block/blast_furnace_front_on",
-		"5": "block/blast_furnace_inner_on",
+		"4": "block/blast_furnace_on",
+		"5": "block/blast_furnace_on_inner",
 		"6": "block/fire_block_0",
 		"particle": "block/blast_furnace_side"
 	},

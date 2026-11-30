@@ -1,6 +1,10 @@
 {
-  "parent": "item/generated",
+  "parent": "item/azalea",
   "textures": {
-    "layer0": "item/flowering_azalea"
+		"0": "item/flowering_azalea",
+		"particle": "block/azalea_plant",
+		"plant": "block/azalea_plant",
+		"top": "block/flowering_azalea_top",
+		"side": "block/flowering_azalea_side"
   }
 }

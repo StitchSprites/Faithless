@@ -4,16 +4,6 @@
 	},
 	"elements": [
 		{
-			"from": [8, 8, 8],
-			"to": [8, 8, 8],
-			"faces": {
-				"north": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "north"},
-				"east": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "east"},
-				"south": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "south"},
-				"west": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "west"}
-			}
-		},
-		{
 			"from": [0, 0, 0],
 			"to": [16, 8, 16],
 			"faces": {

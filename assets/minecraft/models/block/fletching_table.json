@@ -1,5 +1,6 @@
 {
-	"parent": "block/block_workstation",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"textures": {
 		"0": "block/fletching_table_back",
 		"1": "block/fletching_table_front",
@@ -216,6 +217,7 @@
 		{
 			"from": [3, 4, 16],
 			"to": [13, 12, 16.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 5, 16]},
 			"faces": {
 				"east": {"uv": [12, 4, 13, 12], "texture": "#0", "cullface": "south"},
 				"south": {"uv": [3, 4, 13, 12], "texture": "#0", "cullface": "south"},

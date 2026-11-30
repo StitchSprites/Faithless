@@ -2,7 +2,7 @@
 	"parent": "block/sculk_creeper",
 	"ambientocclusion": false,
 	"textures": {
-		"2": "block/sculk_statue"
+		"2": "block/statue_zombie"
 	},
 	"elements": [
 		{
@@ -20,6 +20,7 @@
 		{
 			"from": [3, 0, 8],
 			"to": [7, 12, 12],
+			"rotation": {"angle": 0, "axis": "x", "origin": [5, 12, 8]},
 			"faces": {
 				"north": {"uv": [1, 10, 2, 16], "texture": "#2"},
 				"east": {"uv": [0, 10, 1, 16], "texture": "#2"},

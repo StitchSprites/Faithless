@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/mud_bricks_slab_double"
+    "end": "block/mud_brick_slab_double",
+    "side": "block/mud_brick_slab_double"
   }
 }

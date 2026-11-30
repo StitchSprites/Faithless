@@ -1,6 +1,17 @@
 {
-	"parent": "item/generated",
+	"parent": "minecraft:item/generated",
 	"textures": {
-		"layer0": "item/ender_pearl"
-	}
+		"layer0": "minecraft:item/ender_pearl"
+	},
+	"overrides": [
+		{"predicate": {"cooldown": 0.1}, "model": "item/ender_pearl1"},
+		{"predicate": {"cooldown": 0.2}, "model": "item/ender_pearl2"},
+		{"predicate": {"cooldown": 0.3}, "model": "item/ender_pearl3"},
+		{"predicate": {"cooldown": 0.4}, "model": "item/ender_pearl4"},
+		{"predicate": {"cooldown": 0.5}, "model": "item/ender_pearl5"},
+		{"predicate": {"cooldown": 0.6}, "model": "item/ender_pearl6"},
+		{"predicate": {"cooldown": 0.7}, "model": "item/ender_pearl7"},
+		{"predicate": {"cooldown": 0.8}, "model": "item/ender_pearl8"},
+		{"predicate": {"cooldown": 0.9}, "model": "item/ender_pearl9"}
+	]
 }

@@ -1,0 +1,9 @@
+{
+    "parent": "item/lantern",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "item/soul_lantern",
+		"particle": "block/soul_lantern_grounded",
+		"lantern": "block/soul_lantern_grounded"
+	}
+}

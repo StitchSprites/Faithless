@@ -1,8 +1,8 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/tall_seagrass_bottom",
-		"cross": "block/tall_seagrass_top"
+		"particle": "block/tall_seagrass",
+		"cross": "block/tall_seagrass"
 	},
 	"elements": [
 		{

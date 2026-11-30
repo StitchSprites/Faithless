@@ -1,7 +1,6 @@
 {
-  "parent": "block/cube_transparent",
+  "parent": "item/template_transparent_block",
 	"textures": {
-		"all": "block/jungle_leaves",
-		"inner": "block/jungle_leaves"
+		"all": "block/jungle_leaves"
 	}
 }

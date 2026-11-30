@@ -2,6 +2,6 @@
 	"parent": "block/polished_granite_stair_tnw",
 	"textures": {
 		"0": "block/quartz_stairs",
-		"particle": "block/quartz_block"
+		"particle": "block/quartz"
 	}
 }

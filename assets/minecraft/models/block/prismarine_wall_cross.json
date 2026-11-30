@@ -1,5 +1,5 @@
 {
-	"parent": "block/wall_cross",
+	"parent": "block/brick_wall_cross",
 	"textures": {
 		"wall": "block/prismarine_wall",
 		"particle": "block/prismarine"

@@ -1,7 +1,7 @@
 {
   "parent": "block/cross_tall_down",
   "textures": {
-    "cross": "block/rose_bush_top",
+    "cross": "block/rose_bush",
     "particle": "block/air"
   }
 }

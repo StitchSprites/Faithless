@@ -1,8 +1,7 @@
 {
-  "parent": "block/cube_bottom_top",
+  "parent": "block/orientable_vertical",
   "textures": {
-    "top": "block/dropper_front_vertical",
-    "bottom": "block/dropper_end",
+    "front": "block/dropper_front_vertical",
     "side": "block/dropper_top"
   }
 }

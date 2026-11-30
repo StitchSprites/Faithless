@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/banjo_7"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/banjo_7",
+    "side": "block/note_block"
+  }
+}

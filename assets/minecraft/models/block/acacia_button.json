@@ -1,6 +1,6 @@
 {
-	"parent": "block/button",
-	"textures": {
-		"texture": "block/acacia_button"
-	}
+  "parent": "block/button",
+  "textures": {
+    "texture": "block/acacia_button"
+  }
 }

@@ -42,11 +42,6 @@
 		"gui": {
 			"rotation": [21.46, -40.63, 0.08],
 			"scale": [0.63, 0.63, 0.63]
-		},
-        "firstperson_righthand": {
-            "rotation": [ 0, 135, 0 ],
-            "translation": [ 0, 0, 0 ],
-            "scale": [ 0.40, 0.40, 0.40 ]
-        }
+		}
 	}
 }

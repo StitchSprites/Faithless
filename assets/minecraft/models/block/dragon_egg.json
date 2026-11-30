@@ -1,5 +1,4 @@
 {
-	"parent": "block/block_workstation",
 	"textures": {
 		"0": "block/dragon_egg",
 		"1": "block/dragon_egg_top",

@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "item/alt/wind_charge9"
+        "layer0": "item/wind_charge/wind_charge9"
     }
 }

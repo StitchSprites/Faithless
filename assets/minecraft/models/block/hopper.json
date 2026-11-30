@@ -1,5 +1,4 @@
 {
-    "parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
 		"3": "block/hopper_bottom",

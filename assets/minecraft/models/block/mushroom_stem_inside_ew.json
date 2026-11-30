@@ -1,7 +1,7 @@
 {
-    "parent": "block/template_single_face_rot",
+    "parent": "block/template_single_face",
     "ambientocclusion": false,
     "textures": {
-        "texture": "block/mushroom_stem_inside_ns"
+        "texture": "block/mushroom_stem_inside_ew"
     }
 }

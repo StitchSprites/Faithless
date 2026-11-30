@@ -1,16 +1,28 @@
 {
-	"pack": {
-		"description": "An alternate look and feel of Minecraft §6(By §bStitch§6)",
-		"min_format": [84, 0],
-		"max_format": [84, 0]
-	},
-	"sodium": {
-		"ignored_shaders": [
-			"rendertype_clouds.fsh",
-			"rendertype_clouds.vsh",
-			"terrain.vsh",
-			"terrain.fsh",
-			"fog.glsl"
-		]
+  "pack": {
+    "description": "An alternate look and feel of Minecraft §6(By §bStitch§6)",
+    "pack_format": 16,
+    "supported_formats": {
+	  "min_inclusive": 16, 
+	  "max_inclusive": 256
 	}
+  },
+  "sodium": {
+        "ignored_shaders": [
+            "rendertype_cutout.fsh",
+            "rendertype_cutout.json",
+            "rendertype_cutout.vsh",
+            "rendertype_cutout_mipped.fsh",
+            "rendertype_cutout_mipped.json",
+            "rendertype_cutout_mipped.vsh",
+            "rendertype_solid.fsh",
+            "rendertype_solid.json",
+            "rendertype_solid.vsh",
+            "rendertype_translucent.json",
+            "rendertype_translucent.vsh",
+            "rendertype_tripwire.json",
+            "rendertype_tripwire.vsh",
+            "fog.glsl"
+        ]
+    }
 }

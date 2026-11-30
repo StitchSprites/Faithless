@@ -1,12 +1,13 @@
 {
-	"parent": "block/template_vault",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/template_vault",
 	"textures": {
 		"bottom": "block/vault_bottom_ominous",
 		"innerbottom": "block/vault_innerbottom_ominous",
 		"front": "block/vault_front_ejecting_ominous",
 		"side": "block/vault_side_on_ominous",
 		"top": "block/vault_top_ominous",
-		"particle": "block/alt/ominous_trial_key"
+		"particle": "item/ominous_trial_key"
 	},
 	"elements": [
 		{

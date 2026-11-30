@@ -1,4 +1,5 @@
 {
+	"credit": "Made with Blockbench",
 	"textureSize": [32, 16],
 	"texture": "textures/entity/cem/shulker_bullet.png",
 	"models": [

@@ -1,6 +1,6 @@
 {
-  "parent": "block/cube_ore",
+  "parent": "minecraft:block/cube_ore",
   "textures": {
-    "side": "block/emerald_ore"
+    "side": "minecraft:block/emerald_ore"
   }
 }

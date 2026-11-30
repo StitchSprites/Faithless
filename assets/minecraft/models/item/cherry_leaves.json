@@ -1,7 +1,6 @@
 {
-  "parent": "block/cube_transparent",
+  "parent": "item/template_transparent_block",
 	"textures": {
-		"all": "block/cherry_leaves",
-		"inner": "block/cherry_leaves"
+		"all": "block/cherry_leaves"
 	}
 }

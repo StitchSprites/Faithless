@@ -1,7 +1,7 @@
 {
 	"textures": {
 		"2": "block/bell",
-		"particle": "block/particle/bell"
+		"particle": "block/bell_particle"
 	},
 	"elements": [
 		{

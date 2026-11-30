@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/end_stone_brick_slab_double"
+    "end": "block/end_stone_brick_slab_double",
+    "side": "block/end_stone_brick_slab_double"
   }
 }

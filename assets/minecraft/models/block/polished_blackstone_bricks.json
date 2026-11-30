@@ -1,7 +1,7 @@
 {
-	"parent": "block/cube_bricks",
+	"parent": "block/stone_bricks",
 	"textures": {
-		"all": "block/polished_blackstone_bricks_model",
+		"0": "block/polished_blackstone_bricks_model",
 		"particle": "block/polished_blackstone_bricks"
 	}
 }

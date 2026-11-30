@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/flute_21"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/flute_21",
+    "side": "block/note_block"
+  }
+}

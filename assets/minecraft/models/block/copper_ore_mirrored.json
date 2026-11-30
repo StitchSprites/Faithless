@@ -1,6 +1,6 @@
 {
-  "parent": "block/cube_ore_mirrored",
+  "parent": "minecraft:block/cube_ore_mirrored",
   "textures": {
-    "side": "block/copper_ore"
+    "side": "minecraft:block/copper_ore"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/warped_slab_double"
+    "end": "block/warped_planks_slab_side",
+    "side": "block/warped_planks_slab_side"
   }
 }

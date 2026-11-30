@@ -7,33 +7,59 @@
 	},
 	"elements": [
 		{
-			"from": [8, 16, 0],
-			"to": [8, 16.01, 16],
+			"from": [8, 0, 0],
+			"to": [8, 16, 16],
 			"shade": false,
-			"rotation": {"angle": -45, "axis": "y", "origin": [8, 40, 8]},
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 24, 8]},
 			"faces": {
 				"east": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "up"},
 				"west": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "up"}
 			}
 		},
 		{
-			"from": [8, 16, 0],
-			"to": [8, 16.01, 16],
+			"from": [8, 0, 0],
+			"to": [8, 16, 16],
 			"shade": false,
-			"rotation": {"angle": 45, "axis": "y", "origin": [8, 40, 8]},
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 24, 8]},
 			"faces": {
 				"east": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "up"},
 				"west": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "up"}
 			}
 		},
 		{
-			"from": [-8, 4, -8],
-			"to": [24, 4, -7.99],
+			"from": [0, 10, 0],
+			"to": [16, 10, 8],
 			"shade": false,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -6, -23]},
 			"faces": {
-				"up": {"uv": [0, 0, 16, 16], "texture": "#4", "cullface": "down"},
-				"down": {"uv": [0, 16, 16, 0], "texture": "#4", "cullface": "down"}
+				"up": {"uv": [0, 8, 16, 0], "texture": "#4", "cullface": "north"},
+				"down": {"uv": [0, 0, 16, 8], "texture": "#4", "cullface": "north"}
+			}
+		},
+		{
+			"from": [0, 10, 8],
+			"to": [16, 10, 16],
+			"shade": false,
+			"faces": {
+				"up": {"uv": [0, 8, 16, 0], "rotation": 180, "texture": "#4", "cullface": "south"},
+				"down": {"uv": [0, 0, 16, 8], "rotation": 180, "texture": "#4", "cullface": "south"}
+			}
+		},
+		{
+			"from": [8, 7, 0],
+			"to": [16, 7, 16],
+			"shade": false,
+			"faces": {
+				"up": {"uv": [0, 8, 16, 0], "rotation": 90, "texture": "#4", "cullface": "east"},
+				"down": {"uv": [0, 0, 16, 8], "rotation": 270, "texture": "#4", "cullface": "east"}
+			}
+		},
+		{
+			"from": [0, 7, 0],
+			"to": [8, 7, 16],
+			"shade": false,
+			"faces": {
+				"up": {"uv": [0, 8, 16, 0], "rotation": 270, "texture": "#4", "cullface": "west"},
+				"down": {"uv": [0, 0, 16, 8], "rotation": 90, "texture": "#4", "cullface": "west"}
 			}
 		}
 	]

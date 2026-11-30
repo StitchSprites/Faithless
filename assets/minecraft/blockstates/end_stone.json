@@ -10,8 +10,9 @@
 		},
 		{
 		"apply": [ 
-			{ "model": "block/air", "weight": 25 },
-			{ "model": "block/end_stone_foliage", "weight": 1 }
+			{ "model": "block/air", "weight": 200 },
+			{ "model": "block/end_stone_foliage", "weight": 1 },
+			{ "model": "block/end_stone_foliage", "weight": 1, "y": 90} 
 			]
 		}
     ]

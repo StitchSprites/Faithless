@@ -1,6 +1,5 @@
 {
-	"credit": "Made with Blockbench",
-	"textureSize": [64, 64],
+	"textureSize": [64, 32],
 	"models": [
 		{
 			"part": "body",

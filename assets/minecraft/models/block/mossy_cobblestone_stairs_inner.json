@@ -1,5 +1,5 @@
 {
-    "parent": "block/inner_stairs",
+    "parent": "block/cut_inner_stairs",
     "textures": {
         "bottom": "block/mossy_cobblestone",
         "top": "block/mossy_cobblestone_stairs_top",

@@ -1,5 +1,5 @@
 {
-	"parent": "block/block_workstation",
+	"parent": "block/block",
 	"textures": {
 		"side": "block/composter_side",
 		"side2": "block/composter_side2",

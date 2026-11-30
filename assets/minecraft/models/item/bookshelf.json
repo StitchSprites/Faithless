@@ -1,11 +1,7 @@
 {
-  "parent": "block/block_workstation",
+  "parent": "block/cube_column",
   "textures": {
-    "up": "block/bookshelf_top",
-    "down": "block/bookshelf_top",
-    "north": "block/bookshelf",
-    "east": "block/bookshelf",
-    "south": "block/bookshelf",
-    "west": "block/bookshelf"
+    "end": "block/bookshelf_top",
+    "side": "block/bookshelf"
   }
 }

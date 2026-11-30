@@ -13,7 +13,8 @@
                 "south": { "uv": [ 6, 0, 10, 16 ], "texture": "#texture" },
                 "west":  { "uv": [ 6, 0, 10, 16 ], "texture": "#texture" },
                 "east":  { "uv": [ 6, 0, 10, 16 ], "texture": "#texture" }
-            }
+            },
+            "__comment": "Center post"
         }
     ]
 }

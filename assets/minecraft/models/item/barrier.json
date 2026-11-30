@@ -1,7 +1,8 @@
 {
-  "parent": "block/cube_invisible",
+  "parent": "item/template_invisible_block",
 	"textures": {
-		"all": "item/alt/barrier_block",
-		"item": "item/alt/barrier"
+		"all": "block/barrier_block",
+		"end": "block/barrier_block",
+		"item": "item/barrier_inventory"
 	}
 }

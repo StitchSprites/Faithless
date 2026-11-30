@@ -1,7 +1,7 @@
 {
-	"parent": "block/wall_side",
+	"parent": "block/brick_wall_side",
 	"textures": {
 		"wall": "block/deepslate_tile_wall",
-		"particle": "block/deepslate_tiles"
+		"particle": "block/deepslate_tile"
 	}
 }

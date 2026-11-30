@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_column",
   "textures": {
-    "end": "block/oak_slab_top",
-    "side": "block/oak_slab_side"
+    "end": "block/oak_planks_slab_top",
+    "side": "block/oak_planks_slab_side"
   }
 }

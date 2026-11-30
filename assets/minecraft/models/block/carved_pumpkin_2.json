@@ -4,7 +4,6 @@
     "top": "block/pumpkin_top",
     "front": "block/carved_pumpkin_2",
     "bottom": "block/pumpkin_bottom",
-    "side": "block/pumpkin_side",
-	"particle": "block/particle/pumpkin"
+    "side": "block/pumpkin_side"
   }
 }

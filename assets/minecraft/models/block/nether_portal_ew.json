@@ -1,0 +1,75 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "block/nether_portal_fog",
+		"portal": "block/nether_portal",
+		"particle": "block/air"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 0],
+			"to": [10, 16, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#portal"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#portal"}
+			}
+		},
+		{
+			"from": [10, 0, 0.01],
+			"to": [10, 16, 0.01],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"south": {"uv": [9.5, 0, 15, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [10, 0, 15.99],
+			"to": [10, 16, 15.99],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"north": {"uv": [1, 0, 6.5, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [10, 0.01, 0],
+			"to": [10, 0.01, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"up": {"uv": [1, 0, 6.5, 8], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"from": [6, 0, 0.01],
+			"to": [6, 16, 0.01],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"south": {"uv": [1, 0, 6.5, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [6, 0, 15.99],
+			"to": [6, 16, 15.99],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 15, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [6, 0.01, 0],
+			"to": [6, 0.01, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4.005, 8]},
+			"faces": {
+				"up": {"uv": [9.5, 0, 15, 8], "rotation": 180, "texture": "#1"}
+			}
+		}
+	]
+}

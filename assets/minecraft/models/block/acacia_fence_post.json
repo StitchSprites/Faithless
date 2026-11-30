@@ -1,7 +1,8 @@
 {
-    "parent": "block/fence_post_alt",
+    "parent": "block/oak_fence_post",
 	"textures": {
-		"side": "block/acacia_fence",
-		"end": "block/stripped_acacia_log_top"
+		"texture": "block/acacia_fence",
+		"log": "block/stripped_acacia_log_top",
+		"particle": "block/stripped_acacia_log_top"
 	}
 }

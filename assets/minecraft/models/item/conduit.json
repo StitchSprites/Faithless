@@ -1,6 +1,52 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "item/conduit"
-  }
+	"credit": "Made with Blockbench",
+	"parent": "item/end_portal_frame",
+	"ambientocclusion": false,
+	"textures": {
+		"0": "block/entity/conduit/cage",
+		"2": "block/entity/conduit/open_eye",
+		"5": "item/conduit",
+		"particle": "block/entity/conduit/open_eye"
+	},
+	"elements": [
+		{
+			"from": [6, 4, 6],
+			"to": [10, 4, 10],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 4, 0]},
+			"faces": {
+				"down": {"uv": [0, 0, 16, 16], "texture": "#5"}
+			}
+		},
+		{
+			"from": [4, 4, 4],
+			"to": [12, 12, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 4, 0]},
+			"faces": {
+				"north": {"uv": [0, 8, 4, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [4, 8, 8, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [8, 8, 12, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [12, 8, 16, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [8, 0, 12, 8], "texture": "#0", "cullface": "up"}
+			}
+		},
+		{
+			"from": [4, 4, 8],
+			"to": [12, 12, 8],
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 8], "texture": "#2"},
+				"south": {"uv": [0, 0, 8, 8], "texture": "#2"}
+			}
+		},
+		{
+			"from": [4, 4, 8],
+			"to": [12, 12, 8],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 8], "texture": "#2"},
+				"south": {"uv": [0, 0, 8, 8], "texture": "#2"}
+			}
+		}
+	]
 }

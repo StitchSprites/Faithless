@@ -1,12 +1,10 @@
 {
-	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "block/snow_carpet_north",
-		"2": "block/snow_carpet_east",
+		"1": "block/snow_north",
+		"2": "block/snow_east",
 		"3": "block/snow_carpet",
-		"4": "block/snow",
-		"texture": "block/snow_carpet_top",
-		"particle": "block/snow"
+		"particle": "block/snow",
+		"texture": "block/snow"
 	},
 	"elements": [
 		{
@@ -25,7 +23,7 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1, 8]},
 			"faces": {
 				"up": {"uv": [0, 0, 16, 16], "texture": "#texture"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#4", "cullface": "down"}
+				"down": {"uv": [0, 0, 16, 16], "texture": "#texture", "cullface": "down"}
 			}
 		},
 		{

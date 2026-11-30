@@ -1,0 +1,11 @@
+{
+	"parent": "block/cube_all",
+	"textures": {
+		"north": "block/smithing_table_front",
+		"south": "block/smithing_table_back",
+		"east": "block/smithing_table_side",
+		"west": "block/smithing_table_side_2",
+		"up": "block/smithing_table_top",
+		"down": "block/smithing_table_bottom"
+	}
+}

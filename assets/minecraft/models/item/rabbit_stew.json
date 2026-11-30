@@ -1,0 +1,7 @@
+{
+	"parent": "item/mushroom_stew",
+	"textures": {
+		"1": "item/rabbit_stew_model",
+		"particle": "block/air"
+	}
+}

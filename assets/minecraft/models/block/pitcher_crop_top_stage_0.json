@@ -1,1 +1,6 @@
-{"parent":"block/air"}
+{
+    "ambientocclusion": false,
+    "textures": {
+        "particle": "block/air"
+    }
+}

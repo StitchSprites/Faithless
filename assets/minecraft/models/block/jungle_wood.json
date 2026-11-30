@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/jungle_wood"
+    "end": "block/jungle_wood",
+    "side": "block/jungle_wood"
   }
 }

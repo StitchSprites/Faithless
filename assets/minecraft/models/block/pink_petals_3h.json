@@ -1,6 +1,7 @@
 {
-    "parent": "block/pink_petals_4h",
+    "parent": "block/pink_petals_1h",
 	"textures": {
-		"1": "block/pink_petals_3"
+		"1": "block/pink_petals_3",
+		"particle": "block/pink_petals"
 	}
 }

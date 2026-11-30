@@ -2,7 +2,7 @@
 	"ambientocclusion": false,
 	"textures": {
         "particle": "block/air",
-        "pod": "block/pitcher_crop_bottom"
+        "pod": "block/pitcher_pod_stage_1"
 	},
 	"elements": [
 		{

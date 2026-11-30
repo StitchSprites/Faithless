@@ -1,6 +1,6 @@
 {
-	"parent": "item/template_disc",
+	"parent": "disc",
 	"textures": {
-		"0": "item/alt/disc_13"
+		"0": "item/disc_13"
 	}
 }

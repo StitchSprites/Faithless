@@ -1,6 +1,7 @@
 {
-  "parent": "item/generated",
+  "parent": "item/rail",
   "textures": {
-    "layer0": "item/detector_rail"
-  }
+		"0": "block/detector_rail_3d",
+		"1": "item/detector_rail"
+	}
 }

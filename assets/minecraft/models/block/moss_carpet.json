@@ -1,10 +1,62 @@
 {
-	"parent": "block/template_moss",
 	"textures": {
-		"north": "block/moss_carpet_north",
-		"east": "block/moss_carpet_east",
-		"side": "block/moss_carpet",
-		"down": "block/moss_block",
-		"top": "block/moss_carpet_top"
-	}
+		"1": "block/moss_north",
+		"2": "block/moss_east",
+		"3": "block/moss_carpet",
+		"particle": "block/moss_block",
+		"texture": "block/moss_block"
+	},
+	"elements": [
+		{
+			"from": [-0.02, -2, -0.02],
+			"to": [16.02, 1, 16.02],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 3], "texture": "#3", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 3], "texture": "#3", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 3], "texture": "#3", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 3], "texture": "#3", "cullface": "west"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 1, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#texture"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#texture", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 1, 0],
+			"to": [16, 1, 0],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#1", "cullface": "north"}
+			}
+		},
+		{
+			"from": [16, 1, 0],
+			"to": [16, 1, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#2", "cullface": "east"}
+			}
+		},
+		{
+			"from": [0, 1, 16],
+			"to": [16, 1, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 16, 16, 0], "texture": "#1", "cullface": "south"}
+			}
+		},
+		{
+			"from": [0, 1, 0],
+			"to": [0, 1, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#2", "cullface": "west"}
+			}
+		}
+	]
 }

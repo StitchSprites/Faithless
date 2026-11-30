@@ -1,4 +1,5 @@
 {
+	"credit": "Made with Blockbench",
 	"textures": {
 		"particle": "block/air"
 	},
@@ -18,6 +19,7 @@
 		{
 			"from": [2.9, 16, 2.9],
 			"to": [13.1, 13, 13.1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 3, 0]},
 			"faces": {
 				"north": {"uv": [3, 13, 13, 16], "rotation": 180, "texture": "#texture"},
 				"east": {"uv": [13, 3, 16, 13], "rotation": 270, "texture": "#texture"},

@@ -1,7 +1,6 @@
 {
-  "parent": "block/cube_transparent",
+  "parent": "item/template_transparent_block",
 	"textures": {
-		"all": "block/tinted_glass",
-		"inner": "block/tinted_glass"
+		"all": "block/tinted_glass"
 	}
 }

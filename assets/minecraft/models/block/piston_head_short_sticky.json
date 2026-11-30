@@ -3,7 +3,7 @@
   "textures": {
     "platform": "block/piston_top_sticky",
     "side": "block/piston_side_sticky",
-    "unsticky": "block/piston_head_bottom_sticky",
-    "neck": "block/piston_neck_sticky"
+    "unsticky": "block/piston_head_bottom",
+    "neck": "block/piston_neck"
   }
 }

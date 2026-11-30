@@ -1,7 +1,8 @@
 {
-  "parent": "block/cube_invisible",
+  "parent": "item/template_invisible_block",
   "textures": {
-	"all": "item/alt/light_block_7",
+	"all": "block/light_block_7",
+	"end": "block/light_block_bottom_7",
     "item": "item/light_07"
   }
 }

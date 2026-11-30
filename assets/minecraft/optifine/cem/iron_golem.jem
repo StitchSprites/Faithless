@@ -1,4 +1,5 @@
 {
+	"credit": "Made with Blockbench",
 	"textureSize": [128, 128],
 	"texture": "textures/entity/cem/iron_golem.png",
 	"models": [

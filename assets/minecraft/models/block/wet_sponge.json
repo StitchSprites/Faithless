@@ -2,6 +2,6 @@
   "parent": "block/cube_all",
   "textures": {
     "all": "block/wet_sponge",
-    "particle": "block/particle/wet_sponge"
+    "particle": "block/wet_sponge_particle"
   }
 }
