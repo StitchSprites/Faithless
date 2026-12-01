@@ -9,7 +9,7 @@
 			"invertAxis": "xy",
 			"translate": [0, -23, 0],
 			"boxes": [
-				{"coordinates": [-4, 24, -4, 8, 8, 8], "textureOffset": [32, 0]}
+				{"coordinates": [-4, 23.75, -4, 8, 8, 8], "textureOffset": [32, 0]}
 			]
 		},
 		{

@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/blue_grab_pack",
+  "parent": "minecraft:models/cit/blue_grab_pack",
 	"textures": {
 		"0": "item/red_grab_pack",
 		"particle": "item/red_grab_pack"
