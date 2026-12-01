@@ -5,6 +5,6 @@
 		"side": "block/melon_side",
 		"top": "block/melon_top",
 		"break": "block/melon_break",
-		"particle": "block/particle/melon"
+		"particle": "block/melon_particle"
   }
 }

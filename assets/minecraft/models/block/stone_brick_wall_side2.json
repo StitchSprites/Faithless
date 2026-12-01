@@ -1,5 +1,5 @@
 {
-	"parent": "block/wall_side2",
+	"parent": "block/brick_wall_side2",
 	"textures": {
 		"wall": "block/stone_brick_wall",
 		"particle": "block/stone_bricks"

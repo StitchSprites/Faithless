@@ -2,7 +2,7 @@
 	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
-		"1": "block/chorus_plant_model",
+		"1": "block/chorus_plant_model2",
 		"particle": "block/chorus_plant"
 	},
 	"elements": [
@@ -44,6 +44,7 @@
 		{
 			"from": [-4, -16, 7],
 			"to": [20, 3, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, -6.5, 7]},
 			"faces": {
 				"north": {"uv": [6, 8, 12, 12], "texture": "#1"},
 				"south": {"uv": [6, 8, 12, 12], "texture": "#1"}

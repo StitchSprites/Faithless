@@ -1,6 +1,8 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/damaged_anvil"
-    }
+	"parent": "item/anvil",
+	"ambientocclusion": false,
+	"textures": {
+		"4": "block/damaged_anvil_top",
+		"6": "item/damaged_anvil"
+	}
 }

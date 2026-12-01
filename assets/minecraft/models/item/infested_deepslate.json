@@ -1,7 +1,7 @@
 {
-	"parent": "block/cube_infested",
-	"textures": {
-		"side": "block/deepslate",
-		"end": "block/deepslate_top"
-	}
+  "parent": "block/cube_column",
+  "textures": {
+    "side": "block/infested_deepslate",
+    "end": "block/infested_deepslate_top"
+  }
 }

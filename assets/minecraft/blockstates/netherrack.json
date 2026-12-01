@@ -74,7 +74,7 @@
 		},
 		{
 		"apply": [ 
-			{ "model": "block/air", "weight": 100 },
+			{ "model": "block/air", "weight": 1 },
 			{ "model": "block/nether_algae", "weight": 1 }
 			]
 		}

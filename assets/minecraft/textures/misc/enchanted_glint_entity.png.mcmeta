@@ -1,2 +1,6 @@
-{ "texture": { "blur": true } }
+{
+  "texture": {
+    "blur": false
+  }
+}
 

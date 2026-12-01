@@ -1,7 +1,7 @@
 {
-	"parent": "block/cube_bricks_v",
+	"parent": "block/stone_bricks",
 	"textures": {
-		"all": "block/mossy_stone_bricks_v1",
+		"0": "block/mossy_stone_bricks_model",
 		"particle": "block/mossy_stone_bricks"
 	}
 }

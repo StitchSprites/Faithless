@@ -19,7 +19,8 @@
 			"to": [15.5, 16, 9.5],
 			"faces": {
 				"north": {"uv": [0, 0, 15, 16], "texture": "#all"},
-				"south": {"uv": [0, 0, 15, 16], "texture": "#all"}
+				"south": {"uv": [0, 0, 15, 16], "texture": "#all"},
+				"up": {"uv": [13, 0, 16, 3], "texture": "#all", "cullface": "up"}
 			}
 		},
 		{

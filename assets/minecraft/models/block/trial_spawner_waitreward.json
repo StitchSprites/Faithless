@@ -1,10 +1,10 @@
 {   "parent": "block/spawner",
 	"textures": {
-		"top": "block/trial_spawner_top_waitreward",
-		"side": "block/trial_spawner_side_waitreward",
-		"bottom": "block/trial_spawner_bottom_waitreward",
+		"top": "block/trial_spawner_waitreward_top",
+		"side": "block/trial_spawner_waitreward_side",
+		"bottom": "block/trial_spawner_waitreward_bottom",
 		"intop": "#bottom",
-		"inside": "block/trial_spawner_inside_waitreward",
+		"inside": "block/trial_spawner_waitreward_inside",
 		"inbottom": "#bottom"
 	}
 }

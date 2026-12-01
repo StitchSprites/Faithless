@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/hat_1"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/hat_1",
+    "side": "block/note_block"
+  }
+}

@@ -1,10 +1,10 @@
 {
   "variants": {
     "": [
-      { "model": "block/deepslate_lapis_ore" },
-      { "model": "block/deepslate_lapis_ore_mirrored" },
-      { "model": "block/deepslate_lapis_ore", "y": 180 },
-      { "model": "block/deepslate_lapis_ore_mirrored", "y": 180 }
+      { "model": "minecraft:block/deepslate_lapis_ore" },
+      { "model": "minecraft:block/deepslate_lapis_ore_mirrored" },
+      { "model": "minecraft:block/deepslate_lapis_ore", "y": 180 },
+      { "model": "minecraft:block/deepslate_lapis_ore_mirrored", "y": 180 }
     ]
   }
 }

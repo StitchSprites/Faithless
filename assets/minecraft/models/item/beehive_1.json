@@ -5,7 +5,8 @@
 		"1": "block/beehive_front_honey",
 		"2": "block/beehive_side_honey",
 		"3": "block/beehive_end",
-		"4": "item/alt/beehive_1",
+		"4": "block/beehive_1",
+		"5": "block/bees",
 		"particle": "block/beehive_end"
 	}
 }

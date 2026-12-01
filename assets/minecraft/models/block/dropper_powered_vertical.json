@@ -1,8 +1,7 @@
 {
-  "parent": "block/cube_bottom_top",
+  "parent": "minecraft:block/orientable_vertical",
   "textures": {
-    "top": "block/dropper_front_vertical_on",
-    "bottom": "block/dropper_end",
-    "side": "block/dropper_top_on"
+    "front": "minecraft:block/dropper_front_vertical_on",
+    "side": "minecraft:block/dropper_top_on"
   }
 }

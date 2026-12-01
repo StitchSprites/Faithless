@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "item/alt/ender_pearl6"
+        "layer0": "item/ender_pearl/ender_pearl6"
     }
 }

@@ -1,7 +1,7 @@
 {
-	"parent": "block/slab_brick_top",
+  "parent": "block/stone_brick_slab_top",
 	"textures": {
-		"all": "block/end_stone_bricks_model",
+		"0": "block/end_stone_bricks_model",
 		"particle": "block/end_stone_bricks"
 	}
 }

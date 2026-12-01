@@ -1,5 +1,5 @@
 {
-  "parent": "block/oak_sapling2",
+  "parent": "block/cross_tall_up",
   "textures": {
     "cross": "block/birch_sapling_2"
   }

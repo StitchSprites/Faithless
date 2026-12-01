@@ -7,6 +7,6 @@
         "calibrated_side": "block/calibrated_sculk_sensor_input_side",
         "tendrils": "block/sculk_sensor_tendril_inactive",
         "top": "block/calibrated_sculk_sensor_top",
-        "particle": "block/particle/sculk"
+        "particle": "block/sculk_particle"
     }
 }

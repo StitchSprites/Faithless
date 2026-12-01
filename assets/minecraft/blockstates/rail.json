@@ -20,7 +20,7 @@
       "y": 90
     },
     "shape=north_east": {
-      "model": "block/rail_corner",
+      "model": "block/rail_corner2",
       "y": 270
     },
     "shape=north_south": {
@@ -34,7 +34,7 @@
       "model": "block/rail_corner"
     },
     "shape=south_west": {
-      "model": "block/rail_corner",
+      "model": "block/rail_corner2",
       "y": 90
     }
   }

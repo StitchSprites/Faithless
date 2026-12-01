@@ -2,6 +2,6 @@
   "parent": "block/cube_mirrored_all",
   "textures": {
     "all": "block/sculk",
-    "particle": "block/particle/sculk"
+    "particle": "block/sculk_particle"
   }
 }

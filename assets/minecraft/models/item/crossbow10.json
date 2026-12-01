@@ -1,6 +1,6 @@
 {
     "parent": "item/crossbow1",
     "textures": {
-        "layer0": "item/crossbow_pulling_9"
+        "layer0": "item/crossbow/crossbow10"
     }
 }

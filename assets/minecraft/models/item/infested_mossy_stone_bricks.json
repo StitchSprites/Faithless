@@ -1,6 +1,6 @@
 {
-	"parent": "block/cube_infested",
-	"textures": {
-		"all": "block/mossy_stone_bricks"
-	}
+  "parent": "item/infested_stone_bricks",
+  "textures": {
+    "0": "block/infested_mossy_stone_bricks_model"
+  }
 }

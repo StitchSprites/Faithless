@@ -9,7 +9,7 @@
 		"top": "block/sculk_shrieker_top",
 		"inner_top": "block/sculk_shrieker_inner_top",
 		"souls": "block/sculk_shrieker_souls",
-		"particle": "block/particle/sculk"
+		"particle": "block/sculk_particle"
 	},
 	"elements": [
 		{

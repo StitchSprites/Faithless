@@ -1,7 +1,7 @@
 {
-  "parent": "block/cube_transparent_waxed",
+  "parent": "item/template_transparent_outline_block",
 	"textures": {
 		"all": "block/weathered_copper_grate",
-		"inner": "block/alt/weathered_copper_grate_inner"
+		"inner": "block/weathered_copper_grate_inner"
 	}
 }

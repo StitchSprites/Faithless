@@ -1,6 +1,6 @@
 {
-  "parent": "item/handheld_rod",
-  "textures": {
-    "layer0": "item/carrot_on_a_stick_3"
-  }
+	"parent": "item/carrot_on_a_stick",
+	"textures": {
+		"0": "item/carrot_on_a_stick_model_3"
+	}
 }

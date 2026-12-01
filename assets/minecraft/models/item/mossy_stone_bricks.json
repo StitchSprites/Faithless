@@ -1,5 +1,5 @@
 {
-	"parent": "item/stone_bricks",
+	"parent": "item/bricks",
 	"textures": {
 		"0": "block/mossy_stone_bricks_model"
 	}

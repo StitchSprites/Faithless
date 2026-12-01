@@ -1,6 +1,6 @@
 {
-  "parent": "block/cube_glow",
+  "parent": "block/cube_all",
 	"textures": {
-		"all": "item/alt/redstone_lamp"
+		"all": "block/redstone_lamp_inventory"
 	}
 }

@@ -2,7 +2,7 @@
 	"ambientocclusion": false,
 	"textures": {
 		"2": "block/statue_zombie_bones",
-		"particle": "block/particle/sculk"
+		"particle": "block/sculk_particle"
 	},
 	"elements": [
 		{

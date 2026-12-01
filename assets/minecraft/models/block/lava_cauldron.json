@@ -12,12 +12,12 @@
 	},
 	"elements": [
 		{
-			"from": [1, 14, 1],
-			"to": [15, 14, 15],
+			"from": [1, 15, 1],
+			"to": [15, 15, 15],
 			"shade": false,
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
 			"faces": {
-				"up": {"uv": [1, 1, 15, 15], "texture": "#content", "cullface": "up"}
+				"up": {"uv": [1, 1, 15, 15], "texture": "#content", "cullface": "up"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#content"}
 			}
 		},
 		{
@@ -25,7 +25,7 @@
 			"to": [15, 6, 15],
 			"shade": false,
 			"faces": {
-				"up": {"uv": [1, 1, 15, 15], "texture": "#inbottom", "cullface": "up"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#content", "cullface": "up"},
 				"down": {"uv": [1, 1, 15, 15], "texture": "#content"}
 			}
 		},

@@ -1,5 +1,6 @@
 {
-	"parent": "block/block_workstation",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
 		"0": "block/beacon",
@@ -48,6 +49,7 @@
 			"from": [4.5, 4.5, 4.5],
 			"to": [11.5, 11.5, 11.5],
 			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
 				"north": {"uv": [4, 4, 12, 12], "texture": "#0"},
 				"east": {"uv": [4, 4, 12, 12], "texture": "#0"},
@@ -61,6 +63,7 @@
 			"from": [12, 12, 12],
 			"to": [4, 4, 4],
 			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
 				"north": {"uv": [3, 3, 4, 4], "texture": "#0"},
 				"east": {"uv": [3, 3, 4, 4], "texture": "#0"},

@@ -54,6 +54,27 @@
 		},
 		{
 		"apply": [ 
+			{ "model": "block/air", "weight": 250 },
+			{ "model": "block/lily_fireflies_0", "weight": 1 },
+			{ "model": "block/lily_fireflies_22", "weight": 1 },
+			{ "model": "block/lily_fireflies_-22", "weight": 1 },
+			{ "model": "block/lily_fireflies_45", "weight": 1 },
+			{ "model": "block/lily_fireflies_0", "weight": 1, "y": 90 },
+			{ "model": "block/lily_fireflies_22", "weight": 1, "y": 90 },
+			{ "model": "block/lily_fireflies_-22", "weight": 1, "y": 90 },
+			{ "model": "block/lily_fireflies_45", "weight": 1, "y": 90 },
+			{ "model": "block/lily_fireflies_0", "weight": 1, "y": 180 },
+			{ "model": "block/lily_fireflies_22", "weight": 1, "y": 180 },
+			{ "model": "block/lily_fireflies_-22", "weight": 1, "y": 180 },
+			{ "model": "block/lily_fireflies_45", "weight": 1, "y": 180 },
+			{ "model": "block/lily_fireflies_0", "weight": 1, "y": 270 },
+			{ "model": "block/lily_fireflies_22", "weight": 1, "y": 270 },
+			{ "model": "block/lily_fireflies_-22", "weight": 1, "y": 270 },
+			{ "model": "block/lily_fireflies_45", "weight": 1, "y": 270 }
+			]
+		},
+		{
+		"apply": [ 
 			{ "model": "block/air", "weight": 200 },
 			{ "model": "block/lily_flower1", "weight": 15 },
 			{ "model": "block/lily_flower2", "weight": 15 },

@@ -1,6 +1,3 @@
 {
-  "parent": "block/cube_waxed",
-	"textures": {
-		"all": "block/exposed_copper"
-	}
+  "parent": "block/waxed_exposed_copper"
 }

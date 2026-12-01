@@ -1,7 +1,7 @@
 {
     "parent": "block/red_tulip",
 	"textures": {
-		"1": "block/orange_tulip_front",
-		"2": "block/orange_tulip_stem"
+		"1": "block/flower/orange_tulip",
+		"2": "block/flower/orange_tulip_stem"
 	}
 }

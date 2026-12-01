@@ -1,5 +1,5 @@
 {
-  "parent": "block/cube_waxed",
+  "parent": "item/template_outline_block",
 	"textures": {
 		"all": "block/oxidized_chiseled_copper"
 	}

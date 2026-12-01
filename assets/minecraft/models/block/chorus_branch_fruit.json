@@ -1,7 +1,7 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"0": "block/chorus_flower_dead",
+		"0": "block/chorus_plant_model",
 		"particle": "block/chorus_plant"
 	},
 	"elements": [

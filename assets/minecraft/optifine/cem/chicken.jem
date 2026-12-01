@@ -1,5 +1,6 @@
 {
 	"credit": "Made with Blockbench",
+	"texture": "textures/entity/chicken.png",
 	"textureSize": [64, 32],
 	"models": [
 		{
@@ -76,8 +77,8 @@
 				},
 				{
 					"coordinates": [0, 1, 1, 0, 4, 5],
-					"uvEast": [38, 14, 43, 18],
-					"uvWest": [43, 14, 48, 18]
+					"uvEast": [19, 13, 24, 9],
+					"uvWest": [19, 13, 24, 9]
 				}
 			],
 			"animations": [

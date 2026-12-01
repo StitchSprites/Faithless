@@ -1,6 +1,7 @@
 {
-    "parent": "item/waxed_icon",
-    "textures": {
-        "layer0": "item/weathered_copper_trapdoor"
-    }
+	"parent": "item/acacia_trapdoor",
+	"textures": {
+		"0": "block/weathered_copper_trapdoor",
+		"1": "item/waxed_weathered_copper_trapdoor"
+	}
 }

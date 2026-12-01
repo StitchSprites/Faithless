@@ -5,14 +5,14 @@
       "x": 90
     },
     "extended=false,facing=east": {
-      "model": "block/sticky_piston_horizontal",
+      "model": "block/sticky_piston",
       "y": 90
     },
     "extended=false,facing=north": {
-      "model": "block/sticky_piston_horizontal"
+      "model": "block/sticky_piston"
     },
     "extended=false,facing=south": {
-      "model": "block/sticky_piston_horizontal",
+      "model": "block/sticky_piston",
       "y": 180
     },
     "extended=false,facing=up": {
@@ -20,7 +20,7 @@
       "x": 270
     },
     "extended=false,facing=west": {
-      "model": "block/sticky_piston_horizontal",
+      "model": "block/sticky_piston",
       "y": 270
     },
     "extended=true,facing=down": {
@@ -28,14 +28,14 @@
       "x": 90
     },
     "extended=true,facing=east": {
-      "model": "block/sticky_piston_base_horizontal",
+      "model": "block/sticky_piston_base",
       "y": 90
     },
     "extended=true,facing=north": {
-      "model": "block/sticky_piston_base_horizontal"
+      "model": "block/sticky_piston_base"
     },
     "extended=true,facing=south": {
-      "model": "block/sticky_piston_base_horizontal",
+      "model": "block/sticky_piston_base",
       "y": 180
     },
     "extended=true,facing=up": {
@@ -43,7 +43,7 @@
       "x": 270
     },
     "extended=true,facing=west": {
-      "model": "block/sticky_piston_base_horizontal",
+      "model": "block/sticky_piston_base",
       "y": 270
     }
   }

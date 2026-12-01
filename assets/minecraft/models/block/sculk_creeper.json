@@ -1,8 +1,9 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"2": "block/sculk_statue",
-		"particle": "block/particle/sculk"
+		"2": "block/statue_creeper",
+		"3": "block/candle_lit",
+		"particle": "block/sculk_particle"
 	},
 	"elements": [
 		{

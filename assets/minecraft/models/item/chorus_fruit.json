@@ -1,6 +1,17 @@
 {
-	"parent": "item/generated",
+	"parent": "minecraft:item/generated",
 	"textures": {
-		"layer0": "item/chorus_fruit"
-	}
+		"layer0": "minecraft:item/chorus_fruit"
+	},
+	"overrides": [
+		{"predicate": {"cooldown": 0.1}, "model": "item/chorus_fruit1"},
+		{"predicate": {"cooldown": 0.2}, "model": "item/chorus_fruit2"},
+		{"predicate": {"cooldown": 0.3}, "model": "item/chorus_fruit3"},
+		{"predicate": {"cooldown": 0.4}, "model": "item/chorus_fruit4"},
+		{"predicate": {"cooldown": 0.5}, "model": "item/chorus_fruit5"},
+		{"predicate": {"cooldown": 0.6}, "model": "item/chorus_fruit6"},
+		{"predicate": {"cooldown": 0.7}, "model": "item/chorus_fruit7"},
+		{"predicate": {"cooldown": 0.8}, "model": "item/chorus_fruit8"},
+		{"predicate": {"cooldown": 0.9}, "model": "item/chorus_fruit9"}
+	]
 }

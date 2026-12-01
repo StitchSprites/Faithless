@@ -2,6 +2,6 @@
   "parent": "block/template_glazed_terracotta",
   "textures": {
     "pattern": "block/netherrack_scout",
-    "particle": "block/particle/netherrack"
+    "particle": "block/netherrack_particle"
   }
 }

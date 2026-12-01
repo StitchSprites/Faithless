@@ -1,5 +1,5 @@
 {
-	"parent": "block/wall_cross_tall",
+	"parent": "block/brick_wall_cross_tall",
 	"textures": {
 		"wall": "block/cobblestone_wall",
 		"particle": "block/cobblestone"

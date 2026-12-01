@@ -1,6 +1,3 @@
 {
-  "parent": "block/slab_waxed",
-	"textures": {
-		"all": "block/cut_copper"
-	}
+  "parent": "block/waxed_cut_copper_slab"
 }

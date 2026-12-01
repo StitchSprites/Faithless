@@ -3,7 +3,7 @@
 	"textures": {
 		"0": "block/bookshelf1",
 		"2": "block/bookshelf_trim",
-		"particle": "block/particle/bookshelf"
+		"particle": "block/bookshelf_particle"
 	},
 	"elements": [
 		{

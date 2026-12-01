@@ -1,5 +1,6 @@
 {
-	"parent": "block/block_workstation",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"textures": {
 		"inside": "block/cauldron_inside",
 		"inbottom": "block/cauldron_inbottom",

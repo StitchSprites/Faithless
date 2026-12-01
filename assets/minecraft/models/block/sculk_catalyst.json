@@ -4,6 +4,6 @@
     "bottom": "block/sculk_catalyst_bottom",
     "side": "block/sculk_catalyst_side",
     "top": "block/sculk_catalyst_top",
-    "particle": "block/particle/sculk"
+    "particle": "block/sculk_particle"
   }
 }

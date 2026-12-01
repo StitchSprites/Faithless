@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/green_bed"
-    }
+	"parent": "item/red_bed",
+	"textures": {
+		"1": "block/entity/bed/green",
+		"4": "item/green_bed"
+	}
 }

@@ -2,7 +2,7 @@
     "parent": "item/template_skull",
     "display": {
         "gui": {
-            "translation": [ -1, 2, 16 ],
+            "translation": [ -1, 2, 0 ],
             "rotation": [ 30, 45, 0 ],
             "scale": [ 0.95, 0.95, 0.95 ]
         },

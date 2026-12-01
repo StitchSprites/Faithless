@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/didgeridoo_20"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/didgeridoo_20",
+    "side": "block/note_block"
+  }
+}

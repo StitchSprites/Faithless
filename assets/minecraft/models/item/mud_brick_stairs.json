@@ -1,6 +1,6 @@
 {
   "parent": "block/stairs_inventory",
   "textures": {
-    "side": "block/mud_bricks_even_side"
+    "side": "block/mud_brick_stairs"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/dark_oak_wood"
+    "end": "block/dark_oak_wood",
+    "side": "block/dark_oak_wood"
   }
 }

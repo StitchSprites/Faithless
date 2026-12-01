@@ -1,5 +1,5 @@
 {
-  "parent": "item/handheld_sword_left",
+  "parent": "item/handheld",
   "textures": {
     "layer0": "item/wooden_sword"
   }

@@ -1,6 +1,5 @@
 {
     "multipart": [
-		{ "apply": { "model": "block/brick_particle" } },
         {   "when": { "facing": "north", "half": "bottom", "shape": "straight" },
 		"apply": { "model": "block/brick_stairs_n_straight", "y": 180 }
         },

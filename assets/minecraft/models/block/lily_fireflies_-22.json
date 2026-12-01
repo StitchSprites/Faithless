@@ -1,0 +1,20 @@
+{
+    "ambientocclusion": false,
+    "textures": {
+		"1": "block/fireflies",
+        "particle": "block/lily_pad",
+        "texture": "block/lily_pad"
+    },
+    "elements": [
+		{
+			"from": [-16, 0, 8],
+			"to": [32, 32, 8],
+			"shade": false,
+			"rotation": {"angle": -22.5, "axis": "y", "origin": [8, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 5.4, 16, 16], "texture": "#1"},
+				"south": {"uv": [16, 0, 0, 10.6], "texture": "#1"}
+			}
+		}
+    ]
+}

@@ -1,9 +1,8 @@
-{	
-	"parent": "block/block",
+{	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
-		"0": "item/cit/baby",
-		"particle": "item/cit/baby"
+		"0": "item/baby",
+		"particle": "item/baby"
 	},
 	"elements": [
 		{
@@ -11,6 +10,7 @@
 			"from": [6, 0, 6],
 			"to": [10, 0, 10],
 			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
 				"down": {"uv": [0, 8.5, 8, 16], "texture": "#0", "tintindex": 0}
 			}
@@ -20,6 +20,7 @@
 			"from": [6, 0, 6],
 			"to": [10, 0, 10],
 			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
 				"down": {"uv": [8, 8.5, 16, 16], "texture": "#0"}
 			}
@@ -28,6 +29,7 @@
 			"name": "wrap_body",
 			"from": [4.5, 0, 4],
 			"to": [11.5, 6, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 21, 0]},
 			"faces": {
 				"north": {"uv": [3.5, 3.5, 7, 6.5], "texture": "#0", "tintindex": 0},
 				"east": {"uv": [3.5, 3.5, 0, 6.5], "texture": "#0", "tintindex": 0},

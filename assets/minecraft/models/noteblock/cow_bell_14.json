@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/cow_bell_14"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/cow_bell_14",
+    "side": "block/note_block"
+  }
+}

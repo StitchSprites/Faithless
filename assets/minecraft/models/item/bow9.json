@@ -3,18 +3,9 @@
 	"parent": "item/bow0",
 	"textures": {
 		"1": "block/entity/arrow",
-		"layer0": "block/alt/bow_grip",
-		"string": "block/alt/bow_pulling_8"
+		"layer0": "item/bow/bow9"
 	},
 	"elements": [
-		{
-			"from": [0, 0, 8],
-			"to": [16, 16, 8],
-			"faces": {
-				"north": {"uv": [16, 0, 0, 16], "texture": "#string"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#string"}
-			}
-		},
 		{
 			"from": [0, 0, 7.5],
 			"to": [16, 16, 8.5],
@@ -284,8 +275,8 @@
 			"to": [7.5, 13.5, 11.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 0.5, 0.5]},
 			"faces": {
-				"east": {"uv": [0, 5, 5, 10], "rotation": 270, "texture": "#1"},
-				"west": {"uv": [0, 5, 5, 10], "rotation": 90, "texture": "#1"}
+				"east": {"uv": [0, 2.5, 2.5, 5], "rotation": 270, "texture": "#1"},
+				"west": {"uv": [0, 2.5, 2.5, 5], "rotation": 90, "texture": "#1"}
 			}
 		},
 		{
@@ -293,8 +284,8 @@
 			"to": [8.5, 11.5, 11.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 0.5, 0.5]},
 			"faces": {
-				"up": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"},
-				"down": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"}
+				"up": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"}
 			}
 		},
 		{
@@ -302,8 +293,8 @@
 			"to": [8.5, 13.5, 9.5],
 			"rotation": {"angle": -45, "axis": "z", "origin": [0.5, 0.5, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 5], "texture": "#1"},
-				"south": {"uv": [0, 0, 16, 5], "rotation": 180, "texture": "#1"}
+				"north": {"uv": [0, 0, 8, 2.5], "texture": "#1"},
+				"south": {"uv": [0, 0, 8, 2.5], "rotation": 180, "texture": "#1"}
 			}
 		}
 	]

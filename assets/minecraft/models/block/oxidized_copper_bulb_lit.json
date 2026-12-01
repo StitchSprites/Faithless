@@ -1,5 +1,5 @@
 {
-  "parent": "block/cube_glow",
+  "parent": "block/cube_all_glow",
   "textures": {
     "all": "block/oxidized_copper_bulb_lit",
     "particle": "block/oxidized_copper_bulb"

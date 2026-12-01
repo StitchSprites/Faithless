@@ -1,6 +1,7 @@
 {
-"parent": "block/bars_cross",
-  "textures": {
-    "material": "block/iron_bars"
-  }
+    "parent": "block/template_pane_cross",
+	"textures": {
+		"0": "block/iron_bars",
+		"1": "block/iron_bars_top"
+	}
 }

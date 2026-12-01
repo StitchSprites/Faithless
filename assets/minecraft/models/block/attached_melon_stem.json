@@ -4,6 +4,6 @@
 		"2": "block/melon_stem",
 		"3": "block/melon_side",
 		"4": "block/melon_top",
-		"particle": "block/particle/melon_stem"
+		"particle": "block/melon_stem_particle"
 	}
 }

@@ -1,9 +1,8 @@
 {
-	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"1": "block/red_tulip_front",
-		"2": "block/red_tulip_stem",
+		"1": "block/flower/red_tulip",
+		"2": "block/flower/red_tulip_stem",
 		"particle": "block/air"
 	},
 	"elements": [
@@ -28,41 +27,27 @@
 			}
 		},
 		{
-			"from": [5.5, 9, 6.5],
-			"to": [10.5, 14, 9.5],
+			"from": [6.5, 9, 6.5],
+			"to": [9.5, 13, 9.5],
 			"shade": false,
 			"faces": {
-				"north": {"uv": [0, 0, 5, 5], "texture": "#1"},
-				"south": {"uv": [0, 0, 5, 5], "texture": "#1"},
-				"down": {"uv": [0, 6, 5, 9], "texture": "#1"}
+				"north": {"uv": [3, 3, 6, 7], "texture": "#1"},
+				"east": {"uv": [6, 3, 9, 7], "texture": "#1"},
+				"south": {"uv": [9, 3, 12, 7], "texture": "#1"},
+				"west": {"uv": [0, 3, 3, 7], "texture": "#1"},
+				"down": {"uv": [6, 0, 9, 3], "texture": "#1"}
 			}
 		},
 		{
-			"from": [6.5, 9, 5.5],
-			"to": [9.5, 14, 10.5],
+			"from": [9.5, 9, 6.5],
+			"to": [6.5, 13, 9.5],
 			"shade": false,
 			"faces": {
-				"east": {"uv": [0, 0, 5, 5], "texture": "#1"},
-				"west": {"uv": [0, 0, 5, 5], "texture": "#1"}
-			}
-		},
-		{
-			"from": [10.5, 9, 6.5],
-			"to": [5.5, 14, 9.5],
-			"shade": false,
-			"faces": {
-				"north": {"uv": [4, 0, 9, 5], "texture": "#1"},
-				"south": {"uv": [4, 0, 9, 5], "texture": "#1"},
-				"down": {"uv": [4, 6, 9, 9], "texture": "#1"}
-			}
-		},
-		{
-			"from": [9.5, 9, 5.5],
-			"to": [6.5, 14, 10.5],
-			"shade": false,
-			"faces": {
-				"east": {"uv": [4, 0, 9, 5], "texture": "#1"},
-				"west": {"uv": [4, 0, 9, 5], "texture": "#1"}
+				"north": {"uv": [3, 10, 6, 14], "texture": "#1"},
+				"east": {"uv": [6, 10, 9, 14], "texture": "#1"},
+				"south": {"uv": [9, 10, 12, 14], "texture": "#1"},
+				"west": {"uv": [0, 10, 3, 14], "texture": "#1"},
+				"down": {"uv": [6, 7, 9, 10], "texture": "#1"}
 			}
 		}
 	]

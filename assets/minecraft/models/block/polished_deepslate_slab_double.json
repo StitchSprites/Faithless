@@ -1,6 +1,7 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube_column",
   "textures": {
-    "all": "block/polished_deepslate_slab_double"
+    "end": "block/polished_deepslate_slab_top_double",
+    "side": "block/polished_deepslate_slab_side_double"
   }
 }

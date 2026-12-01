@@ -1,7 +1,8 @@
 {
   "animation": {
-	  "width": 32,
-	  "height": 32,
+    "frametime": 1,
+        "width": 16,
+        "height": 32,
     "frames": [
 	  16,
 	  17,

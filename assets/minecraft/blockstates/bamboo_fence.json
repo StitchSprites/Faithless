@@ -3,31 +3,31 @@
     {
       "when": { "north": "false", "east": "false", "south": "false", "west": "false" },
       "apply": {
-        "model": "block/bamboo_fence_post2"
+        "model": "block/bamboo_fence_post"
       }
     },
     {
       "when": { "north": "true" },
       "apply": {
-        "model": "block/bamboo_fence_post"
+        "model": "block/bamboo_fence_post_tied"
       }
     },
     {
       "when": { "east": "true" },
       "apply": {
-        "model": "block/bamboo_fence_post"
+        "model": "block/bamboo_fence_post_tied"
       }
     },
     {
       "when": { "south": "true" },
       "apply": {
-        "model": "block/bamboo_fence_post"
+        "model": "block/bamboo_fence_post_tied"
       }
     },
     {
       "when": { "west": "true" },
       "apply": {
-        "model": "block/bamboo_fence_post"
+        "model": "block/bamboo_fence_post_tied"
       }
     },
     {

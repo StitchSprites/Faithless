@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/birch_trapdoor"
-    }
+	"parent": "item/acacia_trapdoor",
+	"textures": {
+		"0": "block/birch_trapdoor",
+		"1": "item/birch_trapdoor"
+	}
 }

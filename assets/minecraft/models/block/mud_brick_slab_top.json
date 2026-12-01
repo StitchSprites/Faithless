@@ -1,8 +1,8 @@
 {
   "parent": "block/slab_top",
   "textures": {
-    "bottom": "block/mud_bricks_even_bottom",
-    "side": "block/mud_bricks_even_side",
-    "top": "block/mud_bricks_top"
+        "bottom": "block/mud_brick_slab_bottom",
+        "top": "block/mud_bricks_top",
+        "side": "block/mud_bricks"
   }
 }

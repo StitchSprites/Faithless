@@ -8,7 +8,7 @@
 		"side": "block/sculk_shrieker_side",
 		"top": "block/sculk_shrieker_top",
 		"inner_top": "block/sculk_shrieker_inner_top",
-		"particle": "block/particle/sculk"
+		"particle": "block/sculk_particle"
 	},
 	"elements": [
 		{

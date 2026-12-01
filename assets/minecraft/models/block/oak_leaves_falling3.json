@@ -1,0 +1,6 @@
+{
+  "parent": "block/leaves_falling",
+  "textures": {
+    "leaf": "block/oak_leaves_falling3"
+  }
+}

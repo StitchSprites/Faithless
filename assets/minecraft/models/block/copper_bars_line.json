@@ -1,6 +1,0 @@
-{
-"parent": "block/bars_line",
-  "textures": {
-    "material": "block/copper_bars"
-  }
-}

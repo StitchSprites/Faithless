@@ -1,5 +1,5 @@
 {
-	"parent": "block/block_workstation",
+	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
 		"0": "block/pumpkin_bottom",
@@ -7,8 +7,8 @@
 		"3": "block/pumpkin_top",
 		"4": "block/pumpkin_inner",
 		"5": "block/pumpkin_torch",
-		"6": "block/jack_o_lantern",
-		"particle": "block/particle/pumpkin"
+		"6": "block/jack_o_lantern_empty",
+		"particle": "block/pumpkin_side"
 	},
 	"elements": [
 		{

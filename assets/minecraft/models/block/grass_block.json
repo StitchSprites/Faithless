@@ -1,6 +1,6 @@
 {   "parent": "block/block",
     "textures": {
-        "particle": "block/particle/grass_block",
+        "particle": "block/grass_block_particle",
         "bottom": "block/dirt",
         "top": "block/grass_block_top2",
         "side": "block/grass_block_side",

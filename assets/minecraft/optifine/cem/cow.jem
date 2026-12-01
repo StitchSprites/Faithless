@@ -1,6 +1,5 @@
 {
-	"credit": "Made with Blockbench",
-	"textureSize": [64, 64],
+	"textureSize": [64, 32],
 	"models": [
 		{
 			"part": "head",
@@ -89,12 +88,12 @@
 					"boxes": [
 						{
 							"coordinates": [0, -1, -0.5, 3, 2, 1],
-							"uvNorth": [53, 8, 56, 10],
-							"uvEast": [57, 8, 56, 10],
-							"uvSouth": [60, 8, 57, 10],
-							"uvWest": [53, 8, 52, 10],
-							"uvUp": [53, 8, 56, 7],
-							"uvDown": [56, 7, 59, 8]
+							"uvNorth": [27, 1, 30, 3],
+							"uvEast": [31, 1, 30, 3],
+							"uvSouth": [34, 1, 31, 3],
+							"uvWest": [27, 1, 26, 3],
+							"uvUp": [27, 1, 30, 0],
+							"uvDown": [30, 0, 33, 1]
 						}
 					]
 				},
@@ -106,12 +105,12 @@
 					"boxes": [
 						{
 							"coordinates": [-3, -1, -0.5, 3, 2, 1],
-							"uvNorth": [56, 8, 53, 10],
-							"uvEast": [52, 8, 53, 10],
-							"uvSouth": [57, 8, 60, 10],
-							"uvWest": [56, 8, 57, 10],
-							"uvUp": [56, 8, 53, 7],
-							"uvDown": [59, 7, 56, 8]
+							"uvNorth": [30, 1, 27, 3],
+							"uvEast": [26, 1, 27, 3],
+							"uvSouth": [31, 1, 34, 3],
+							"uvWest": [30, 1, 31, 3],
+							"uvUp": [30, 1, 27, 0],
+							"uvDown": [33, 0, 30, 1]
 						}
 					]
 				}

@@ -2,7 +2,7 @@
 	"ambientocclusion": false,
 	"textures": {
 		"2": "block/tripwire_line_attached",
-		"hook": "block/tripwire_hook_on",
+		"hook": "block/tripwire_hook",
 		"particle": "block/oak_planks"
 	},
 	"elements": [

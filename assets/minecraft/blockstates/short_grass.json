@@ -1,10 +1,13 @@
 {
   "variants": {
     "": [
-		{ "model": "block/grass", "weight": 1250 },
-		{ "model": "block/grass2", "weight": 450 },
-		{ "model": "block/grass3", "weight": 450 },
-		{ "model": "block/grass_clovers", "weight": 200 },
+		{ "model": "block/grass", "weight": 250 },
+		{ "model": "block/grass2", "weight": 250 },
+		{ "model": "block/grass3", "weight": 250 },
+		{ "model": "block/grass4", "weight": 250 },
+		{ "model": "block/grass5", "weight": 250 },
+		{ "model": "block/grass6", "weight": 450 },
+		{ "model": "block/grass7", "weight": 450 },
 		{ "model": "block/grass_stones1", "weight": 1 },
 		{ "model": "block/grass_stones2", "weight": 5 },
 		{ "model": "block/grass_stones3", "weight": 10 },

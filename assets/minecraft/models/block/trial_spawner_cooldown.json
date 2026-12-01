@@ -1,10 +1,10 @@
 {   "parent": "block/spawner",
 	"textures": {
-		"top": "block/trial_spawner_top_cooldown",
-		"side": "block/trial_spawner_side_cooldown",
-		"bottom": "block/trial_spawner_bottom_cooldown",
+		"top": "block/trial_spawner_cooldown_top",
+		"side": "block/trial_spawner_cooldown_side",
+		"bottom": "block/trial_spawner_cooldown_bottom",
 		"intop": "#bottom",
-		"inside": "block/trial_spawner_inside_cooldown",
+		"inside": "block/trial_spawner_cooldown_inside",
 		"inbottom": "#bottom"
 	}
 }

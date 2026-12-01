@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/mangrove_trapdoor"
-    }
+	"parent": "item/acacia_trapdoor",
+	"textures": {
+		"0": "block/mangrove_trapdoor",
+		"1": "item/mangrove_trapdoor"
+	}
 }

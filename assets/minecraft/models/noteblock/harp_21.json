@@ -1,1 +1,7 @@
-{"parent":"noteblock/base","textures":{"0":"block/noteblock/harp_21"}}
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/note_block/harp_21",
+    "side": "block/note_block"
+  }
+}

@@ -1,8 +1,9 @@
 {
+	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"1": "block/oxeye_daisy_front",
-		"2": "block/oxeye_daisy_stem",
+		"1": "block/flower/oxeye_daisy",
+		"2": "block/flower/oxeye_daisy_stem",
 		"particle": "block/air"
 	},
 	"elements": [

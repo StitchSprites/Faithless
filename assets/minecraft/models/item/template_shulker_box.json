@@ -1,5 +1,5 @@
 {
-    "parent": "block/block_workstation",
+    "parent": "item/chest",
     "textures": {
         "particle": "block/purpur"
 	}

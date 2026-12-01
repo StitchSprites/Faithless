@@ -1,9 +1,8 @@
 {
-	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
 		"4": "block/pumpkin_stem",
-		"particle": "block/particle/pumpkin_stem"
+		"particle": "block/pumpkin_stem_particle"
 	},
 	"elements": [
 		{
@@ -12,8 +11,8 @@
 			"shade": false,
 			"rotation": {"angle": 45, "axis": "y", "origin": [8, 7, 8]},
 			"faces": {
-				"east": {"uv": [6.4, 4, 9.6, 8], "texture": "#4"},
-				"west": {"uv": [9.6, 4, 6.4, 8], "texture": "#4"}
+				"east": {"uv": [4, 4, 6, 8], "texture": "#4"},
+				"west": {"uv": [6, 4, 4, 8], "texture": "#4"}
 			}
 		},
 		{
@@ -22,8 +21,8 @@
 			"shade": false,
 			"rotation": {"angle": 45, "axis": "y", "origin": [8, 7, 8]},
 			"faces": {
-				"north": {"uv": [6.4, 4, 9.6, 8], "texture": "#4"},
-				"south": {"uv": [9.6, 4, 6.4, 8], "texture": "#4"}
+				"north": {"uv": [4, 4, 6, 8], "texture": "#4"},
+				"south": {"uv": [6, 4, 4, 8], "texture": "#4"}
 			}
 		}
 	]

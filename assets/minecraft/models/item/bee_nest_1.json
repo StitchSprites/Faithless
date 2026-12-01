@@ -6,7 +6,8 @@
 		"1": "block/bee_nest_front",
 		"2": "block/bee_nest_side",
 		"3": "block/bee_nest_top",
-		"4": "item/alt/bee_nest_1",
+		"4": "block/bee_nest_1",
+		"5": "block/bees",
 		"particle": "block/bee_nest_bottom"
 	},
 	"elements": [
@@ -20,6 +21,24 @@
 				"west": {"uv": [0, 0, 16, 16], "texture": "#4"},
 				"up": {"uv": [0, 0, 16, 16], "texture": "#3"},
 				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, -16, -16],
+			"to": [8, 32, 32],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#5"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#5"}
+			}
+		},
+		{
+			"from": [-16, -16, 8],
+			"to": [32, 32, 8],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#5"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#5"}
 			}
 		}
 	]

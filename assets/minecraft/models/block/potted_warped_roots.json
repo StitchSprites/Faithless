@@ -1,8 +1,10 @@
 {
-	"parent": "block/potted_warped_fungus",
+	"parent": "block/flower_pot_cross_0",
 	"textures": {
 		"vines": "block/flower_pot_warped_roots",
 		"soil": "block/warped_nylium",
-		"plant": "block/warped_roots"
+		"plant": "block/potted_warped_roots",
+		"flowerpot": "block/flower_pot_nether",
+		"flowerpot2": "block/flower_pot_nether_hanging"
 	}
 }

@@ -1,6 +1,6 @@
 {
-  "parent": "block/cube_all",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "block/coal_ore"
+    "all": "minecraft:block/coal_ore"
   }
 }

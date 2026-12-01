@@ -1,0 +1,30 @@
+{
+	"ambientocclusion": false,
+	"parent": "block/block",
+	"textures": {
+		"leaf": "#leaf",
+		"particle": "#all"
+	},
+	"elements": [
+		{
+			"from": [-5.78516, -16, 8],
+			"to": [10.21484, 32, 8],
+			"shade": false,
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [-68, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 16], "rotation": 90, "texture": "#leaf", "cullface": "down", "tintindex": 0},
+				"south": {"uv": [8, 0, 0, 16], "rotation": 270, "texture": "#leaf", "cullface": "down", "tintindex": 0}
+			}
+		},
+		{
+			"from": [-15.30021, -16, 8],
+			"to": [0.69979, 32, 8],
+			"shade": false,
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [-193, 8, 8]},
+			"faces": {
+				"north": {"uv": [8, 0, 16, 16], "rotation": 90, "texture": "#leaf", "cullface": "down", "tintindex": 0},
+				"south": {"uv": [16, 0, 8, 16], "rotation": 270, "texture": "#leaf", "cullface": "down", "tintindex": 0}
+			}
+		}
+	]
+}

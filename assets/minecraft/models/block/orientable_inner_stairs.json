@@ -1,17 +1,8 @@
 {
 	"textures": {
-		"particle": "#side", 
-		"atlas": "block/terrain"
+		"particle": "#side"
 	},
 	"elements": [
-		{
-			"from": [8, 8, 8],
-			"to": [8, 8, 8],
-			"faces": {
-				"north": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "north"},
-				"west": {"uv": [0, 0, 0, 0], "texture": "#atlas", "cullface": "west"}
-			}
-		},
 		{
 			"from": [0, 0, 8],
 			"to": [16, 16, 16],

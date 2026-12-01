@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_column",
   "textures": {
-    "end": "block/mangrove_slab_top",
-    "side": "block/mangrove_slab_side"
+    "end": "block/mangrove_planks_slab_top",
+    "side": "block/mangrove_planks_slab_side"
   }
 }

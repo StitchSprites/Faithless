@@ -1,5 +1,5 @@
 {
-  "parent": "block/block_workstation",
+  "parent": "block/block",
   "textures": {
     "bottom": "block/crafter_bottom",
     "top": "block/crafter_top",

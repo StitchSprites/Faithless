@@ -1,6 +1,5 @@
 {
     "multipart": [
-		{ "apply": { "model": "block/bamboo_particle" } },
         {   "when": { "facing": "east", "half": "bottom", "shape": "straight" },
 		"apply": { "model": "block/bamboo_stairs" }
         },

@@ -1,7 +1,7 @@
 {
-	"parent": "block/cube_glow_outline",
-	"textures": {
-		"all": "block/magma",
-		"outline": "block/particle/magma"
-	}
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "block/magma",
+	"particle": "block/magma_particle"
+  }
 }

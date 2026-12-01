@@ -1,5 +1,6 @@
 {
 	"parent": "block/cube",
+	"texture_size": [32, 32],
 	"textures": {
 		"0": "block/jukebox_side",
 		"2": "block/note_block",
@@ -32,9 +33,19 @@
 			}
 		},
 		{
-			"from": [4, 19.9, 3.45],
-			"to": [12, 27.9, 3.95],
-			"rotation": {"angle": -22.5, "axis": "x", "origin": [7, 24, 6]},
+			"from": [7.49, 17.95, 1.5],
+			"to": [8.51, 21.95, 2.5],
+			"faces": {
+				"north": {"uv": [1, 0, 2, 4], "texture": "#4", "cullface": "up"},
+				"east": {"uv": [2, 0, 3, 4], "texture": "#4", "cullface": "up"},
+				"south": {"uv": [3, 0, 4, 4], "texture": "#4", "cullface": "up"},
+				"west": {"uv": [0, 0, 1, 4], "texture": "#4", "cullface": "up"}
+			}
+		},
+		{
+			"from": [4, 18.9, 4.45],
+			"to": [12, 26.9, 4.95],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [7, 23, 6]},
 			"faces": {
 				"north": {"uv": [8, 8, 16, 16], "texture": "#4", "cullface": "up"},
 				"east": {"uv": [0, 5, 8, 6], "rotation": 270, "texture": "#4", "cullface": "up"},
@@ -45,9 +56,9 @@
 			}
 		},
 		{
-			"from": [7, 22.9, 1.45],
-			"to": [9, 24.9, 3.45],
-			"rotation": {"angle": -22.5, "axis": "x", "origin": [7, 24, 6]},
+			"from": [7, 21.9, 1.45],
+			"to": [9, 23.9, 4.45],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [7, 23, 6]},
 			"faces": {
 				"north": {"uv": [14, 4, 16, 6], "texture": "#4", "cullface": "up"},
 				"east": {"uv": [8, 4, 10, 6], "texture": "#4", "cullface": "up"},
@@ -77,16 +88,6 @@
 				"west": {"uv": [15, 1, 16, 3], "texture": "#4", "cullface": "up"},
 				"up": {"uv": [15, 1, 16, 2], "texture": "#4", "cullface": "up"},
 				"down": {"uv": [15, 2, 16, 3], "texture": "#4", "cullface": "up"}
-			}
-		},
-		{
-			"from": [7.49, 17.95, 1.5],
-			"to": [8.51, 22.95, 2.5],
-			"faces": {
-				"north": {"uv": [0, 0, 5, 1], "rotation": 90, "texture": "#4", "cullface": "up"},
-				"east": {"uv": [0, 1, 5, 2], "rotation": 90, "texture": "#4", "cullface": "up"},
-				"south": {"uv": [0, 2, 5, 3], "rotation": 90, "texture": "#4", "cullface": "up"},
-				"west": {"uv": [0, 3, 5, 4], "rotation": 90, "texture": "#4", "cullface": "up"}
 			}
 		}
 	]

@@ -4,6 +4,6 @@
     "bottom": "block/tnt_bottom",
     "side": "block/tnt_side",
     "top": "block/tnt_top",
-	"particle": "block/particle/tnt"
+	"particle": "block/tnt_particle"
   }
 }

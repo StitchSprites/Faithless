@@ -1,8 +1,9 @@
 {
-	"parent": "block/template_vault",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/template_vault",
 	"textures": {
-		"5": "block/alt/trial_key",
-		"particle": "block/alt/trial_key",
+		"5": "item/trial_key",
+		"particle": "item/trial_key",
 		"bottom": "block/vault_bottom",
 		"innerbottom": "block/vault_innerbottom",
 		"front": "block/vault_front_ejecting",

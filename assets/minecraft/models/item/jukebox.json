@@ -1,11 +1,7 @@
 {
-	"parent": "block/block_workstation",
+	"parent": "block/cube_column",
 	"textures": {
-		"up": "block/alt/jukebox_top",
-		"down": "block/note_block",
-		"north": "block/jukebox_side",
-		"east": "block/jukebox_side",
-		"south": "block/jukebox_side",
-		"west": "block/jukebox_side"
+		"end": "block/jukebox_top_disc",
+		"side": "block/jukebox_side"
 	}
 }

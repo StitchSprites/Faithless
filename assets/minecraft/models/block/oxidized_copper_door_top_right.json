@@ -1,7 +1,6 @@
 {
     "parent": "block/copper_door_top_right",
 	"textures": {
-		"top": "block/oxidized_copper_door_top",
-		"particle": "block/oxidized_copper_door_bottom"
+		"top": "block/oxidized_copper_door"
 	}
 }

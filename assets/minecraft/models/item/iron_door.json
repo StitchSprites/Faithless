@@ -1,0 +1,7 @@
+{
+	"parent": "item/acacia_door",
+	"textures": {
+		"0": "block/iron_door",
+		"1": "item/iron_door"
+	}
+}

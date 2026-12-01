@@ -1,1 +1,4 @@
-{"targets":["overworld"],"has_ground":false}
+{
+   "targets": ["minecraft:overworld"],
+   "has_ground": false
+}
