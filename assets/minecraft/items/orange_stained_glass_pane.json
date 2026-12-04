@@ -1,6 +1,15 @@
 {
   "model": {
-    "type": "model",
-    "model": "item/glass_panes/orange_stained_glass_pane"
+    "type": "condition",
+    "property": "has_component",
+    "component": "custom_name",
+    "on_true": {
+      "type": "model",
+      "model": "item/orange_stained_glass_pane"
+    },
+    "on_false": {
+      "type": "model",
+      "model": "item/glass_panes/orange_stained_glass_pane"
+    }
   }
 }
