@@ -133,7 +133,7 @@
 		#define Ender_Chest true 			//Ender Chest End Portal Effect
 		#define Portal_Fog true 			//Gives the Nether portal ambient fog
 		#define Dimensional_Foliage true 	//Gives the Nether and End some ambient foliage
-		#define Fabulous_End_Crystals false //Enables a distortion shader for End Crystals
+		#define Fabulous_End_Crystals true  //Enables a distortion shader for End Crystals
 
 		#define Billboard_Items true		//2D Items like Beta Minecraft                      //X
 		#define Billboard_Blocks true 		//Cross models become 2d sprites that follow you    //X

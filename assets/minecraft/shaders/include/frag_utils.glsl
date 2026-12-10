@@ -1,9 +1,12 @@
-#version 150
+#ifndef FAITHLESS_FRAG_UTILS_GLSL
+#define FAITHLESS_FRAG_UTILS_GLSL
+
+// NOTE: this file must be included BEFORE config.glsl (config defines Colorblindness as a macro).
 
 // -- Colorblindness --------------------------------------------------------------------------------------
 
-vec3 cone_filter(int Colorblindness, vec3 color) {
-	switch (Colorblindness) {
+vec3 cone_filter(int mode, vec3 color) {
+	switch (mode) {
 	case 1: color = mat3(		
 		0.170556992, 0.170556991,-0.004517144,
 		0.829443014, 0.829443008, 0.004517144,
@@ -26,7 +29,7 @@ vec3 cone_filter(int Colorblindness, vec3 color) {
 
 // -- End Portal --------------------------------------------------------------------------------------
 
-#moj_import <matrix.glsl>
+#include <matrix.glsl>
 #define Portal_Layers 16
 
 float hash12(vec2 p) {
@@ -64,3 +67,5 @@ vec3 render_endParallax(vec3 baseColor, vec2 fragCoord, vec2 screenSize, float G
     }
     return color;
 }
+
+#endif

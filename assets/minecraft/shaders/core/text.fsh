@@ -1,26 +1,50 @@
 #version 330
+#extension GL_ARB_separate_shader_objects : require
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
-#moj_import <minecraft:fog.glsl>
+#include <minecraft:fog.glsl>
 #endif
 
-#moj_import <dynamictransforms.glsl>
-#moj_import <frag_utils.glsl>
-#moj_import <config.glsl>
+#include <dynamictransforms.glsl>
+#include <oit.glsl>
+#include <frag_utils.glsl>
+#include <config.glsl>
 
 uniform sampler2D Sampler0;
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
-in float sphericalVertexDistance;
-in float cylindricalVertexDistance;
+layout(location = 0) in float sphericalVertexDistance;
+layout(location = 1) in float cylindricalVertexDistance;
 #endif
 
-in vec4 vertexColor;
-in vec4 tint;
-in vec2 texCoord0;
-flat in int Debug;
+layout(location = 2) in vec4 vertexColor;
+layout(location = 3) in vec2 texCoord0;
+layout(location = 4) in vec4 tint;
+layout(location = 5) flat in int Debug;
 
-out vec4 fragColor;
+#ifndef OIT_ALPHA_ONLY
+layout(location = 0) out vec4 fragColor;
+#endif
+
+vec4 calculateFinalColor(vec4 color) {
+    #ifdef OIT_ACCUMULATE
+    color = sampleColorForAccumulation(color);
+    #endif
+
+    #if !defined(IS_SEE_THROUGH) && !defined(IS_GUI)
+
+    #ifdef OIT_ACCUMULATE
+    vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
+    #else
+    vec4 fogColor = FogColor;
+    #endif
+
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+    #endif
+
+    color.rgb = cone_filter(Colorblindness, color.rgb);
+    return color;
+}
 
 void main() {
 #ifdef IS_GRAYSCALE
@@ -54,13 +78,14 @@ void main() {
 		 if (tint == debugMenu[10] && Debug == 1) color += 0.1;
 	}
 #endif
-	
+
 #ifdef IS_SEE_THROUGH
-	fragColor = color * ColorModulator;
-#elif defined(IS_GUI)
-	fragColor = color;
-#else
-	fragColor = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
+	color *= ColorModulator;
 #endif
-	fragColor.rgb = cone_filter(Colorblindness, fragColor.rgb);
+
+    #ifdef OIT_ALPHA_ONLY
+    executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
+    #else
+    fragColor = calculateFinalColor(color);
+    #endif
 }

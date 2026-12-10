@@ -1,38 +1,35 @@
-#version 330
+#version 460
+#extension GL_ARB_separate_shader_objects : require
 
-#extension GL_ARB_shader_draw_parameters : enable
-#ifdef GL_ARB_shader_draw_parameters
-    #define VERT_ID (gl_VertexID - gl_BaseVertexARB)
-#else
-    #define VERT_ID gl_VertexID
-#endif
+#include <minecraft:dynamictransforms.glsl>
+#include <minecraft:projection.glsl>
+#include <minecraft:fog.glsl>
+#include <minecraft:sample_lightmap.glsl>
+#include <config.glsl>
 
-#moj_import <minecraft:dynamictransforms.glsl>
-#moj_import <minecraft:projection.glsl>
-#moj_import <minecraft:fog.glsl>
-#moj_import <minecraft:sample_lightmap.glsl>
-#moj_import <config.glsl>
-
-in vec3 Position;
-in vec2 UV0;
-in vec4 Color;
-in ivec2 UV2;
+layout(location = 0) in vec3 Position;
+layout(location = 1) in vec2 UV0;
+layout(location = 2) in vec4 Color;
+layout(location = 3) in ivec2 UV2;
 
 uniform sampler2D Sampler0;
 uniform sampler2D Sampler2;
 
-out float sphericalVertexDistance;
-out float cylindricalVertexDistance;
-out vec2 texCoord0;
-out vec4 vertexColor;
-out vec4 lightMapColor;
+layout(location = 0) out float sphericalVertexDistance;
+layout(location = 1) out float cylindricalVertexDistance;
+layout(location = 2) out vec2 texCoord0;
+layout(location = 3) out vec4 vertexColor;
+layout(location = 4) out vec4 lightMapColor;
 
-out vec3 cubePos;
-out vec4 UV;
-out vec3 glPos;
-out vec2 inUV;
-out float size;
-flat out vec2 face;
+layout(location = 5) out vec3 cubePos;
+layout(location = 6) out vec4 UV;
+layout(location = 7) out vec3 glPos;
+layout(location = 8) out vec2 inUV;
+layout(location = 9) out float size;
+layout(location = 10) flat out vec2 face;
+
+// Index of the vertex inside its quad. Batched draws add a base vertex, so it has to be subtracted (needs #version 460).
+#define VERT_ID (gl_VertexIndex - gl_BaseVertex)
 
 const vec2 corners[4] = vec2[4](vec2(0.0), vec2(0.0, 1.0), vec2(1.0), vec2(1.0, 0.0));
 
@@ -74,10 +71,16 @@ void main() {
         }
     }
 
+    // Defaults for the non-cubic path (every output is written on every path)
+    size = 0.0;
+    UV = vec4(0.0);
+    glPos = vec3(0.0);
+    inUV = vec2(0.0);
+    face = vec2(0.0);
+
     if (Cubic_Particles) {
         vec2 texSize = vec2(textureSize(Sampler0, 0));
         vec2 texUV = UV0 * texSize;
-        size = 0.0;
         float scale = 1.5;
 
         if (floor(texUV) != texUV && texSize.y / texSize.x != 4.0) {
@@ -141,12 +144,6 @@ void main() {
             UV = vec4((vertID == 0) ? texUV : vec2(0.0), (vertID == 2) ? texUV : vec2(0.0));
             face = inUV = corners[vertID];
         }
-    } else {
-        size = 0.0;
-        UV = vec4(0.0);
-        glPos = vec3(0.0);
-        inUV = vec2(0.0);
-        face = vec2(0.0);
     }
 
     vertexColor = tint;

@@ -1,22 +1,18 @@
-#version 150
+#version 460
+#extension GL_ARB_separate_shader_objects : require
 
-// 26.2 batched rendering: gl_VertexID now includes the draw's base vertex offset.
-#extension GL_ARB_shader_draw_parameters : enable
-#ifdef GL_ARB_shader_draw_parameters
-    #define VERT_ID (gl_VertexID - gl_BaseVertexARB)
-#else
-    #define VERT_ID gl_VertexID
-#endif
+#include <dynamictransforms.glsl>
+#include <projection.glsl>
+#include <config.glsl>
+#include <globals.glsl>
 
-#moj_import <dynamictransforms.glsl>
-#moj_import <projection.glsl>
-#moj_import <config.glsl>
-#moj_import <globals.glsl>
+layout(location = 0) in vec3 Position;
+layout(location = 1) in vec4 Color;
 
-in vec3 Position;
-in vec4 Color;
+layout(location = 0) out vec4 vertexColor;
 
-out vec4 vertexColor;
+// Index of the vertex inside its quad. Batched draws add a base vertex, so it has to be subtracted (needs #version 460).
+#define VERT_ID (gl_VertexIndex - gl_BaseVertex)
 
 const int remap_BR_TR_TL_BL[4] = int[4](3, 1, 0, 2);
 const int remap_TL_BL_BR_TR[4] = int[4](0, 2, 3, 1);

@@ -1,10 +1,12 @@
 #version 330
+#extension GL_ARB_separate_shader_objects : require
 
-#moj_import <minecraft:fog.glsl>
-#moj_import <minecraft:dynamictransforms.glsl>
-#moj_import <minecraft:globals.glsl>
-#moj_import <frag_utils.glsl>
-#moj_import <config.glsl>
+#include <minecraft:fog.glsl>
+#include <minecraft:dynamictransforms.glsl>
+#include <minecraft:globals.glsl>
+#include <minecraft:oit.glsl>
+#include <frag_utils.glsl>
+#include <config.glsl>
 
 uniform sampler2D Sampler0;
 
@@ -12,41 +14,77 @@ uniform sampler2D Sampler0;
 uniform sampler2D DissolveMaskSampler;
 #endif
 
-in float sphericalVertexDistance;
-in float cylindricalVertexDistance;
+#ifdef GLINT
+uniform sampler2D GlintSampler;
+#endif
+
+layout(location = 0) in float sphericalVertexDistance;
+layout(location = 1) in float cylindricalVertexDistance;
 #ifdef PER_FACE_LIGHTING
-in vec4 vertexPerFaceColorBack;
-in vec4 vertexPerFaceColorFront;
+layout(location = 2) in vec4 vertexPerFaceColorBack;
+layout(location = 3) in vec4 vertexPerFaceColorFront;
 #else
-in vec4 vertexColor;
+layout(location = 2) in vec4 vertexColor;
 #endif
 
 #ifndef EMISSIVE
-in vec4 lightMapColor;
+layout(location = 4) in vec4 lightMapColor;
 #endif
 
 #ifndef NO_OVERLAY
-in vec4 overlayColor;
+layout(location = 5) in vec4 overlayColor;
 #endif
 
-in vec2 texCoord0;
-in vec4 rawVertexColor;
-in vec3 screenPos;
-flat in int isCrystalBeam;
+layout(location = 6) in vec2 texCoord0;
+#ifdef GLINT
+layout(location = 7) in vec2 texCoordGlint;
+#endif
+layout(location = 8) in vec4 rawVertexColor;
+layout(location = 9) in vec3 screenPos;
+layout(location = 10) flat in int isCrystalBeam;
 
-out vec4 fragColor;
+#ifndef OIT_ALPHA_ONLY
+layout(location = 0) out vec4 fragColor;
+#endif
+
+vec4 calculateFinalColor(vec4 color) {
+    #ifdef GLINT
+    vec4 glintColor = GlintAlpha * texture(GlintSampler, texCoordGlint);
+    // Matches BlendFuntion.GLINT
+    color.rgb += glintColor.rgb * glintColor.rgb;
+    #endif
+
+    #ifdef OIT_ACCUMULATE
+    color = sampleColorForAccumulation(color);
+    vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
+    #else
+    vec4 fogColor = FogColor;
+    #endif
+
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+    color.rgb = cone_filter(Colorblindness, color.rgb);
+    return color;
+}
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0);
     // End Crystal beam: its texture is a single (0, 0, 0, 12) pixel
-    // Writes a marker for post/transparency.fsh instead of a visible color
+    // Writes a marker for post_effect/end_of_frame instead of a visible color
     if (isCrystalBeam != 0) {
+#ifdef OIT_ALPHA_ONLY
+        discard;
+#else
         if (!Fabulous_End_Crystals) {
             discard;
         }
         fragColor = vec4(fract(texCoord0), 0.0, 12.0 / 255.0);
         return;
+#endif
     }
+
+#ifdef OIT_ADDITIVE
+    color.a = min(0.99, color.a);
+#endif
 
 #ifdef ALPHA_CUTOUT
     if (color.a < ALPHA_CUTOUT) {
@@ -68,12 +106,12 @@ void main() {
     faceVertexColor.a = 1.0;
 #endif
 
-#ifndef NO_OVERLAY
+#if !defined(NO_OVERLAY) && !defined(OIT_ALPHA_ONLY)
     color.rgb = mix(overlayColor.rgb, color.rgb, overlayColor.a);
 #endif
 
     vec4 tint = faceVertexColor;
-#ifndef EMISSIVE
+#if !defined(EMISSIVE) && !defined(OIT_ALPHA_ONLY)
     vec4 shade = lightMapColor;
 #else
     vec4 shade = vec4(1.0);
@@ -82,10 +120,12 @@ void main() {
     ivec4 ctrlF = ivec4(color * 255.0 + 0.5);
     switch (ctrlF.a) {
     case 251:
+#ifndef OIT_ALPHA_ONLY
         if (Ender_Chest) {
             vec2 screenSize = gl_FragCoord.xy / (screenPos.xy / screenPos.z * 0.5 + 0.5);
             color.rgb = render_endParallax(Endportal_Colors[0], gl_FragCoord.xy, screenSize, GameTime);
         }
+#endif
         break;
     case 250:
         if (Emissives) {
@@ -100,6 +140,13 @@ void main() {
 
     color *= tint * shade * ColorModulator;
 
-    fragColor = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
-    fragColor.rgb = cone_filter(Colorblindness, fragColor.rgb);
+#ifdef GLINT
+    color.a = max(color.a, GlintAlpha);
+#endif
+
+#ifdef OIT_ALPHA_ONLY
+    executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
+#else
+    fragColor = calculateFinalColor(color);
+#endif
 }

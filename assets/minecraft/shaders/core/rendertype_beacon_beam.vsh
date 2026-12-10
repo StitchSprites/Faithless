@@ -1,22 +1,21 @@
-#version 150
+#version 460
+#extension GL_ARB_separate_shader_objects : require
 
-#moj_import <dynamictransforms.glsl>
-#moj_import <projection.glsl>
+#include <dynamictransforms.glsl>
+#include <projection.glsl>
 
-in vec3 Position;
-in vec4 Color;
-in vec2 UV0;
+layout(location = 0) in vec3 Position;
+layout(location = 1) in vec4 Color;
+layout(location = 2) in vec2 UV0;
 
-uniform mat3 IViewRotMat;
-
-out vec4 vertexColor;
-out vec2 texCoord0;
-out float posY;
+layout(location = 0) out vec4 vertexColor;
+layout(location = 1) out vec2 texCoord0;
+layout(location = 2) out float posY;
 
 void main() {
     texCoord0 = UV0;
 	
-	int vertID = gl_VertexID % 4;
+	int vertID = (gl_VertexIndex - gl_BaseVertex) % 4;
     if (vertID == 0 || vertID == 3) posY = 1024; else posY = 0; 
 	
     vertexColor = Color;
