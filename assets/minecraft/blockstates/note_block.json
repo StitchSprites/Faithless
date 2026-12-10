@@ -1,5 +1,7 @@
 {
-	"multipart":[	
+	"multipart":[
+		{"apply":{"model":"noteblock/fallback"}},
+
 		{"when":{"powered":"false","instrument":"dragon"},"apply":{"model":"noteblock/dragon"}},
 		{"when":{"powered":"false","instrument":"piglin"},"apply":{"model":"noteblock/piglin"}},
 		{"when":{"powered":"false","instrument":"wither_skeleton"},"apply":{"model":"noteblock/wither_skeleton"}},
