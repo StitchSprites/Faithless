@@ -75,6 +75,9 @@ vec3 rendWater(vec3 chunkPos, float yPos, float value, inout vec4 tint) {
     }
     float offsetY = wave * 0.03 * fract(yPos + 0.5);
     tint += offsetY * 2 * vec4(-0.7, 1.0, -0.4, 1.0);
+    // The wave must never push alpha above the vertex's own alpha: the 26.3 transparency passes treat
+    // anything above 0.99 as fully opaque, which would hide everything behind that water pixel.
+    tint.a = min(tint.a, Color.a);
     return vec3(0, offsetY * value, 0);
 }
 
@@ -229,6 +232,7 @@ void main() {
 	case 250: if (Emissives) { tint = vec4(1); shade = vec4(1); } break;					// EMISSIVES
 	case 240: case 239: case 238: if (Dynamic_Slopes) pos = slopes(pos, blockPos, ctrlV.a); break; // Snow & Moss
 	case 200: if (Waving_Features) pos += rendWater(chunkPos, blockPos.y, Waving_Water, tint); break; // WATER & CAULDRON
+	case 180: if (Waving_Features && ctrlV.rgb == ivec3(165)) pos += rendWater(chunkPos, blockPos.y, Waving_Water, tint); break; // VANILLA WATER_OVERLAY (water against glass/leaves/ice): waves with the water
 	case 191: if (Waving_Features) pos += rendWave(chunkPos, Waving_Objects); break;		// NETHER PORTAL
 	case 181: if (Waving_Features && (absPos.xz == vec2(2) || absPos.xz == vec2(3))) {  // LANTERNS
 				if (absPos.y == 1 || absPos.y == 8 || absPos.y == 10) pos += rendSwing(blockPos, Waving_Objects); 

@@ -197,7 +197,10 @@ void main() {
 		#endif
 		break;
 	}
-	if (ctrlF.a == 180 || ctrlF.a == 181) {
+	// 180/181 are control codes that force a texel opaque. Vanilla's water_overlay (the face water gets next to
+	// glass, leaves and ice) is a flat gray (165,165,165) at alpha 180 and must stay translucent.
+	bool isWaterOverlay = ctrlF.a == 180 && ctrlF.rgb == ivec3(165);
+	if ((ctrlF.a == 180 || ctrlF.a == 181) && !isWaterOverlay) {
 		color.a = 1.0;
 	}
 	#ifdef ALPHA_CUTOUT
