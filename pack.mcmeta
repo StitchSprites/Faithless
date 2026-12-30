@@ -6,11 +6,11 @@
 	},
 	"sodium": {
 		"ignored_shaders": [
-			"rendertype_clouds.fsh",
-			"rendertype_clouds.vsh",
 			"terrain.vsh",
 			"terrain.fsh",
-			"fog.glsl"
+			"fog.glsl",
+			"particle.fsh",
+			"particle.vsh"
 		]
 	}
 }

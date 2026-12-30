@@ -131,6 +131,24 @@ vec3 rendHeartbeat(vec3 blockPos) {
     return blockPos * (pulse_vals.x + max(0.0, pulse_vals.y + pulse_vals.z - 0.8)) * 0.5;
 }
 
+int atlasAlpha(ivec2 texel, ivec2 atlasSize) {
+	return int(texelFetch(Sampler0, clamp(texel, ivec2(0), atlasSize - 1), 0).a * 255.0 + 0.5);
+}
+
+// Snow skirt corners (the north/east textures). The model's UVs may be rotated or flipped, so the
+// vertex order says nothing about which side of this UV corner the sprite is on. Instead, look for
+// the texture's own column pattern: 238 then 239 going down, or 240 then 239 going up.
+// Returns 238 or 240, or 0 if this isn't a skirt corner (or two sprites touch and it's ambiguous).
+int snowSkirtCode(ivec2 corner, ivec2 atlasSize) {
+	bool top = false, bottom = false;
+	for (int x = corner.x - 1; x <= corner.x; x++) {
+		if (atlasAlpha(ivec2(x, corner.y), atlasSize) == 238 && atlasAlpha(ivec2(x, corner.y + 1), atlasSize) == 239) top = true;
+		if (atlasAlpha(ivec2(x, corner.y - 1), atlasSize) == 240 && atlasAlpha(ivec2(x, corner.y - 2), atlasSize) == 239) bottom = true;
+	}
+	if (top == bottom) return 0;
+	return top ? 238 : 240;
+}
+
 vec3 slopes(vec3 pos, vec3 blockPos, int ctrl) {
 	if (ctrl == 240 || ctrl == 239) {
 		float slope_offset = clamp((1.0 - Color.r), 0.0, -blockPos.y + 0.5);
@@ -197,6 +215,12 @@ void main() {
 	vec2 edgeDist = abs(texC - round(texC));
 	vec2 texS = texC + (0.5 - corners[vertID]) * 0.5 * step(edgeDist, vec2(0.02));
 	ivec4 ctrlV = ivec4(texelFetch(Sampler0, clamp(ivec2(floor(texS)), ivec2(0), atlasSize - 1), 0) * 255.0 + 0.5);
+
+	// Snow skirts use rotated and flipped UVs, which the corner-order step above can't handle.
+	if (Dynamic_Slopes && all(lessThanEqual(edgeDist, vec2(0.02)))) {
+		int skirt = snowSkirtCode(ivec2(round(texC)), atlasSize);
+		if (skirt != 0) ctrlV.a = skirt;
+	}
 
 	// Beacon gem/glow faces have flipped UVs, so the inward step can miss; their geometry is unique, so accept 251 from any adjacent texel.
 	if (Block_Animations && ctrlV.a != 251 && (absPos.xz == vec2(4) && (absPos.y == 4 || absPos.y == 12) || absPos.xz == vec2(3.5) && (absPos.y == 4.5 || absPos.y == 11.5))) {
